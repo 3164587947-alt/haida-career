@@ -1,28 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "jf59242",
-   "title": "广东海洋大学2027届毕业生校园招聘会（阳江校区专场）",
-   "date": "2026-10-14",
-   "time": "14:30-17:30",
-   "place": "阳江市江城区罗琴路1号（广东海洋大学阳江校区行健运动场南侧主干道）",
-   "kind": "招聘会",
-   "mode": "现场招聘会",
-   "online": false,
-   "url": "https://gdou.jysd.com/jobfair/view/id/59242",
-   "src": "就业网",
-   "campus": "阳江校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "jf59393",
    "title": "文科学院联合专场——2027届毕业生供需见面会",
@@ -1218,6 +1199,26 @@
    "target": ""
   },
   {
+   "id": "cp1158761",
+   "title": "友塔游戏2027校招持续进行中！",
+   "date": "",
+   "pubDate": "2026-12-14",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1158761",
+   "src": "就业网",
+   "company": "友塔游戏2027校招持续进行中！",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
    "id": "cp1157689",
    "title": "苏州科技大学天平学院2027年专任教师招聘",
    "date": "",
@@ -1338,26 +1339,6 @@
    "target": ""
   },
   {
-   "id": "cp1156235",
-   "title": "聚势赋能 电亮未来  ——广州南方投资集团有限公司2027年校园招聘简章",
-   "date": "",
-   "pubDate": "2026-11-30",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1156235",
-   "src": "就业网",
-   "company": "聚势赋能 电亮未来  ——广州南方投资集",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1155832",
    "title": "云南工商学院2026年高层次人才招聘公告",
    "date": "",
@@ -1389,26 +1370,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1154328",
    "src": "就业网",
    "company": "李森智能2027校招启动！运营推广hc多",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1154259",
-   "title": "云南云电投资控股集团有限责任公司  2027年校园招聘",
-   "date": "",
-   "pubDate": "2026-11-25",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1154259",
-   "src": "就业网",
-   "company": "云南云电投资控股集团",
    "campus": "",
    "nature": "",
    "grades": [
@@ -1518,26 +1479,6 @@
    "target": ""
   },
   {
-   "id": "cp1153682",
-   "title": "罗定农商银行2027届秋季校园招聘",
-   "date": "",
-   "pubDate": "2026-11-23",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1153682",
-   "src": "就业网",
-   "company": "罗定农商银行",
-   "campus": "",
-   "nature": "soe",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1153656",
    "title": "中企世华洋（天津）船舶管理有限公司",
    "date": "",
@@ -1569,26 +1510,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1152850",
    "src": "就业网",
    "company": "中科质谱（大连）科技有限公司",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1152833",
-   "title": "硕博招聘在线第二十一届全国博士人才专场双选会",
-   "date": "",
-   "pubDate": "2026-11-18",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1152833",
-   "src": "就业网",
-   "company": "硕博招聘在线第二十一届全国博士人才双选会",
    "campus": "",
    "nature": "",
    "grades": [
@@ -2009,6 +1930,66 @@
    "url": "https://gdou.jysd.com/campus/view/id/1148136",
    "src": "就业网",
    "company": "齐齐哈尔工程学院硕士招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1147881",
+   "title": "锦江酒店2027校园招聘简章",
+   "date": "",
+   "pubDate": "2026-10-23",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1147881",
+   "src": "就业网",
+   "company": "锦江酒店2027校园招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1147850",
+   "title": "衢州市万汇食品有限公司",
+   "date": "",
+   "pubDate": "2026-10-23",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1147850",
+   "src": "就业网",
+   "company": "衢州市万汇食品有限公司",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1147616",
+   "title": "顺丰集团2027届秋招启动！",
+   "date": "",
+   "pubDate": "2026-10-22",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1147616",
+   "src": "就业网",
+   "company": "顺丰集团2027届秋招启动！",
    "campus": "",
    "nature": "",
    "grades": [
