@@ -3,7 +3,7 @@
         图片字体等静态资源「缓存优先」。
    原因：这个站每周都在改数据，缓存优先会让老用户一直看到旧版本。 */
 
-const CACHE = 'haida-career-v16';
+const CACHE = 'haida-career-v18';
 const ASSETS = [
   './',
   './index.html',

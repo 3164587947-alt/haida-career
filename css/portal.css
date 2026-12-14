@@ -655,3 +655,23 @@
 .major-entry .me-hot { color: #a8433f; }
 .major-entry .me-s { font-size: 11.5px; color: #b3b9c0; margin-left: auto; white-space: nowrap; }
 @media (max-width: 900px) { .major-entry .me-s { display: none; } }
+
+/* ══════════════════════════════════════════════════════════
+   首屏轮播背景（2026-12-14 重做）
+   图像为本项目自行生成，无第三方版权，单张 70–210KB。
+   取景统一把主体放右侧、左侧留干净暗部，配合 .focus::before
+   的左深右浅遮罩，白字落在左半边不压脸。
+   ══════════════════════════════════════════════════════════ */
+.slide { background-repeat: no-repeat; background-position: center 42%; background-size: cover; }
+.slide:nth-child(1) { background-image: url(../assets/hero-1.jpg); }
+.slide:nth-child(2) { background-image: url(../assets/hero-2.jpg); }
+.slide:nth-child(3) { background-image: url(../assets/hero-3.jpg); }
+.slide:nth-child(4) { background-image: url(../assets/hero-4.jpg); }
+
+/* 兜底：图没加载出来时不让首屏变白 */
+.focus { background-color: #101a26; }
+
+/* 窄屏把主视觉往下挪，避免主体被裁到画面外 */
+@media (max-width: 900px) {
+  .slide { background-position: 62% 40%; }
+}
