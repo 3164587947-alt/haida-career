@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#fbfcfd"/>
+  <rect x="10" y="10" width="180" height="180" fill="none" stroke="#c9d5e4" stroke-width="2" stroke-dasharray="8 6"/>
+  <g fill="none" stroke="#c9d5e4" stroke-width="4" stroke-linecap="round">
+    <path d="M84 70h32v32H84z"/>
+    <path d="M84 118h10M110 118h6M104 128v14M116 110v22"/>
+  </g>
+  <text x="100" y="176" text-anchor="middle" font-size="13" fill="#9aa1a9"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif">二维码待替换</text>
+</svg>

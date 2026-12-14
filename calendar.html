@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>宣讲日历 · 海大就业导航</title>
+<meta name="description" content="广东海洋大学宣讲会、招聘会与招聘公告日历，数据每日同步自学校就业网。">
+<meta name="theme-color" content="#1c3d6e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='6' fill='%231c3d6e'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>海</text></svg>">
+<link rel="stylesheet" href="css/style.css?v=29">
+</head>
+<body data-page="calendar">
+
+<div class="site-top">
+  <div class="in">
+    <div class="site-id">
+      <span class="emblem">海</span>
+      <div class="txt">
+        <b>海大就业导航</b>
+        <span>面向广东海洋大学学生 · 非校方主办</span>
+      </div>
+    </div>
+    <button class="menu-btn" aria-label="菜单">菜单</button>
+    <div class="site-tools">
+      <span class="lnk">共 <b id="cal-count">0</b> 场 · 更新 <b id="cal-updated2">—</b></span>
+      <a class="lnk" href="about.html">网站地图</a>
+    </div>
+  </div>
+</div>
+
+<nav class="mainnav" id="mainnav">
+  <div class="in">
+    <a href="index.html">网站首页</a>
+    <a href="browse.html?channel=job" data-channel="job">就业信息</a>
+    <a href="browse.html?channel=intern" data-channel="intern">实习信息</a>
+    <a href="browse.html?channel=exam" data-channel="exam">招考信息</a>
+    <a href="calendar.html" class="on">宣讲日历</a>
+    <a href="report.html">数据观察</a>
+    <a href="coop.html">校园合作</a>
+    <a href="about.html">关于本站</a>
+  </div>
+</nav>
+
+<div class="layout">
+
+  <button class="sb-toggle" id="sb-toggle" type="button" aria-expanded="false">
+    筛选条件<span class="sb-tg-t">展开</span>
+  </button>
+
+  <aside class="sidebar">
+    <div class="panel">
+      <div class="panel-hd">信息源</div>
+      <div class="panel-bd tight">
+        <a class="sl" href="https://gdou.jysd.com" target="_blank" rel="noopener"><span>学校就业网</span><span class="n">↗</span></a>
+        <a class="sl" href="browse.html?channel=job"><span>设置筛选条件</span><span class="n">→</span></a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-hd">更新说明</div>
+      <div class="panel-bd" style="font-size:11.5px;color:#4d4d4d;line-height:1.7">
+        宣讲会信息每日同步一次。时间地点以学校就业网原始通知为准，遇临时调整不另行通知。
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-hd">接收提醒</div>
+      <div class="panel-bd" style="font-size:11.5px;color:#4d4d4d;line-height:1.7">
+        把本站添加到手机桌面，或每周固定查看一次。<a href="about.html#follow">详细说明 →</a>
+      </div>
+    </div>
+    <div class="panel side-qr">
+      <div class="panel-hd">关于我</div>
+      <div class="panel-bd">
+        <img src="assets/qr-wechat.png" alt="陈炎坤个人微信二维码">
+        <p>岗位怎么选、简历往哪改、某家公司值不值得投，加微信直接问。</p>
+        <a href="about.html#me">更多 →</a>
+      </div>
+    </div>
+
+  </aside>
+
+  <main class="content">
+
+    <div class="crumb"><a href="index.html">网站首页</a> › 宣讲日历</div>
+
+    <div class="titlebar">
+      <h1>校内宣讲会与招聘会</h1>
+      <p>广东海洋大学各校区场次，数据同步自学校就业网。点日期看当天安排。</p>
+    </div>
+
+    <div class="hint" id="cal-pref"></div>
+
+    <div class="panel cal-panel">
+      <div class="cal-bar">
+        <div class="cal-nav">
+          <button class="cal-btn" id="cal-prev" aria-label="上个月">‹</button>
+          <b id="cal-month">—</b>
+          <button class="cal-btn" id="cal-next" aria-label="下个月">›</button>
+          <button class="cal-today" id="cal-today">回到今天</button>
+        </div>
+        <div class="cal-kinds" id="cal-kinds"></div>
+      </div>
+      <div class="cal-week"><i>一</i><i>二</i><i>三</i><i>四</i><i>五</i><i>六</i><i>日</i></div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-hd" id="cal-day-hd">当日场次</div>
+      <div id="cal-day"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-hd">接下来的场次</div>
+      <div id="cal-upcoming"></div>
+    </div>
+
+    <div class="panel" id="watch-panel">
+      <div class="panel-hd">
+        企业校招提醒
+        <span class="hd-note">按往年窗口提醒，不是官方截止日</span>
+      </div>
+      <div class="panel-bd wp">
+        <p class="wp-intro">上面是学校安排好的宣讲会。如果你心里已经有想去的公司——比如普华永道、中国石油——在下面搜出来点个 ★，它会按<b>往年招聘窗口</b>排进你的日历，也能导出到手机提醒。具体截止日以企业公告为准。</p>
+        <div class="wp-search">
+          <input id="wp-q" type="search" placeholder="搜公司名，如 普华永道 / 中国石油 / 华为" aria-label="搜索公司名">
+          <span class="wp-tip">点 ★ 加入提醒</span>
+        </div>
+        <div id="wp-result"></div>
+        <div id="wp-mine"></div>
+        <div class="wp-foot">
+          <button id="wp-ics" class="btn-p" type="button" disabled>导出到手机日历</button>
+          <span class="wp-hint" id="wp-hint">导出的 .ics 可在手机日历里定时提醒</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-hd">最新招聘公告 <span style="float:right;font-weight:400;color:#808080">来自学校就业网</span></div>
+      <div id="cal-ann"></div>
+    </div>
+
+    <div class="adbox">
+      <div>
+        <div class="k">合作位</div>
+        <div class="t">想在宣讲季做定向曝光？</div>
+        <div class="d">面向广海 2027 届毕业生的求职季合作位。</div>
+      </div>
+      <a class="btn-s" href="about.html#coop">了解合作</a>
+    </div>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="in">
+    <div class="links">
+      <a href="browse.html?channel=job">就业信息</a>
+      <a href="browse.html?channel=intern">实习信息</a>
+      <a href="browse.html?channel=exam">招考信息</a>
+      <a href="calendar.html">宣讲日历</a>
+      <a href="report.html">数据观察</a>
+      <a href="coop.html">校园合作</a>
+      <a href="about.html">关于本站</a>
+      <a href="https://gdou.jysd.com" target="_blank" rel="noopener">学校就业网 ↗</a>
+    </div>
+    <div class="meta">
+      <strong>运营团队：</strong>海大乡创学生团队（学生自建，非校方主办或授权）<br>
+      <strong>数据来源：</strong>广东海洋大学就业信息网、企业官方网站、政府及事业单位公开招聘公告<br>
+      <strong>免责声明：</strong>本站是学生自建的信息聚合与导航工具，不提供招聘、职业中介或人力资源服务，不代收、不代投简历，不向求职者收取任何费用。站内企业名称、招聘方向、时间地点等信息整理自学校就业信息网、企业官网、政府及事业单位公开招聘公告等公开渠道，版权归原发布方所有；本站不转载招聘公告正文，信息与链接仅供参考，准确性与时效性以官方原始发布为准。权利方如认为内容不当，请邮件至 <a href="mailto:a3164587947@163.com">a3164587947@163.com</a>，我们将在 3 个工作日内核实处理。
+    </div>
+    <div class="copy">本站为学生自建信息站点 · 未办理 ICP 备案 · 联系 <a href="mailto:a3164587947@163.com">a3164587947@163.com</a></div>
+  </div>
+</footer>
+
+<script src="js/app.js?v=29"></script>
+<script src="js/track.js?v=1"></script>
+</body>
+</html>

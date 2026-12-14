@@ -1,0 +1,20 @@
+# 不提交的东西
+# 截图与自查产物：体积大，且是过程文件，不进仓库
+shots/
+ref/
+_dump.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 表格素材临时目录
+.sheet-materials/

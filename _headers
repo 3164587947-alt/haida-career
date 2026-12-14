@@ -1,0 +1,34 @@
+# Cloudflare Pages 缓存策略
+# 数据 5 分钟过期：既保证新鲜，又不至于每次全量拉
+
+/data/*
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+
+# HTML 不缓存，必须拿到最新（页面在频繁迭代）
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 带 ?v= 的静态资源可以长缓存，版本变了 URL 就变了
+/js/*
+  Cache-Control: public, max-age=604800
+
+/css/*
+  Cache-Control: public, max-age=604800
+
+# 图片长缓存（注意：换图必须改文件名，否则老用户看到旧图）
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+# Service Worker 自身不能被缓存，否则更新不生效
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 安全响应头
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin

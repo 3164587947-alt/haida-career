@@ -1,0 +1,352 @@
+{
+ "channel": "exam",
+ "label": "招考",
+ "updated": "2026-12-10",
+ "items": [
+  {
+   "id": "gk",
+   "company": "国家公务员考试（国考）",
+   "sub": "公务员",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "cn",
+   "city": "全国",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "法学",
+    "经济学",
+    "汉语言文学",
+    "计算机"
+   ],
+   "window": "公告 10 月中 / 报名 10 月中下旬 / 笔试 11 月底",
+   "windowEnd": 10,
+   "url": "http://www.scs.gov.cn",
+   "note": "应届生身份是最大优势，很多岗位限应届。广海对口岗位集中在税务、海关、海事、统计系统。",
+   "tags": [
+    "国考",
+    "公务员",
+    "应届优势"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "gdsk",
+   "company": "广东省公务员考试（省考）",
+   "sub": "公务员",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "法学",
+    "经济学",
+    "汉语言文学",
+    "计算机"
+   ],
+   "window": "公告 1-2 月 / 笔试 2-3 月",
+   "windowEnd": 2,
+   "url": "https://www.gdzz.gov.cn",
+   "note": "广东省考时间早于多数省份，湛江、茂名等粤西地市岗位竞争相对小，本地生源优势区。",
+   "tags": [
+    "省考",
+    "广东",
+    "本地优势"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "gdxd",
+   "company": "广东省选调生",
+   "sub": "选调生",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业"
+   ],
+   "window": "公告 11-12 月 / 笔试 12 月",
+   "windowEnd": 12,
+   "url": "https://www.gdzz.gov.cn",
+   "note": "只面向指定高校名单，广海是否在内每年调整，需关注当年公告。待遇与晋升优于普通公务员。",
+   "tags": [
+    "选调",
+    "定向",
+    "高门槛"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "sy-gd",
+   "company": "广东省事业单位招聘",
+   "sub": "事业单位",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "不限专业",
+    "教育",
+    "医学",
+    "会计学"
+   ],
+   "window": "全年滚动，各地市单独组织",
+   "windowEnd": 0,
+   "url": "https://hrss.gd.gov.cn",
+   "note": "各地市人社局分别发布。湛江市人社局是本地主要信息源。教师、医疗、综合类分开招聘。",
+   "tags": [
+    "事业编",
+    "广东"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "sy-zj",
+   "company": "湛江市事业单位招聘",
+   "sub": "事业单位",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "zj",
+   "city": "湛江",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "不限专业"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.zhanjiang.gov.cn",
+   "note": "湛江市人社局发布，本地岗位对本地生源友好，竞争明显小于珠三角。",
+   "tags": [
+    "事业编",
+    "湛江本地"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "szyf",
+   "company": "三支一扶（广东）",
+   "sub": "基层项目",
+   "channel": "exam",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东基层",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "不限专业",
+    "农学",
+    "医学",
+    "教育学"
+   ],
+   "window": "公告 4-5 月 / 笔试 5-6 月",
+   "windowEnd": 5,
+   "url": "https://hrss.gd.gov.cn",
+   "note": "服务期 2 年，期满有定向岗位和考公加分。想进体制但暂时考不上的重要跳板。",
+   "tags": [
+    "三支一扶",
+    "基层"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "jdwz",
+   "company": "军队文职",
+   "sub": "军队",
+   "channel": "exam",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "cn",
+   "city": "全国",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "医学",
+    "计算机",
+    "会计学",
+    "外语"
+   ],
+   "window": "公告 12 月 / 笔试次年 1 月",
+   "windowEnd": 12,
+   "url": "http://81rc.81.cn",
+   "note": "待遇参照现役军官，政审严格、体检标准高。会计、医疗、计算机岗位需求大。",
+   "tags": [
+    "军队文职",
+    "稳定",
+    "政审"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "sqgz",
+   "company": "社区工作者 / 村官",
+   "sub": "基层",
+   "channel": "exam",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "不限专业",
+    "社会工作",
+    "法学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "#",
+   "note": "街道办、民政局分别招聘，门槛低于公务员，是进入基层体系的入口。以当地公告为准。",
+   "tags": [
+    "社区",
+    "基层",
+    "门槛较低"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "jszp",
+   "company": "广东省教师招聘",
+   "sub": "教师",
+   "channel": "exam",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "师范类",
+    "汉语言文学",
+    "数学",
+    "英语",
+    "体育"
+   ],
+   "window": "全年滚动，春季集中",
+   "windowEnd": 0,
+   "url": "https://edu.gd.gov.cn",
+   "note": "需要教师资格证。非师范专业也可考，但要提前一年准备教资。",
+   "tags": [
+    "教师编",
+    "教育"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "zj-teacher",
+   "company": "湛江市教师招聘",
+   "sub": "教师",
+   "channel": "exam",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "zj",
+   "city": "湛江",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "师范类",
+    "汉语言文学",
+    "数学",
+    "英语",
+    "学前教育"
+   ],
+   "window": "全年滚动，暑期集中",
+   "windowEnd": 0,
+   "url": "https://www.zhanjiang.gov.cn",
+   "note": "湛江各区县教育局分别招聘，本地生源优势明显。需教师资格证。",
+   "tags": [
+    "教师编",
+    "湛江本地"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "gz-civil",
+   "company": "广州市公务员（市考）",
+   "sub": "公务员",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "gz",
+   "city": "广州",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "法学",
+    "经济学",
+    "计算机"
+   ],
+   "window": "公告 9-10 月 / 笔试 11 月",
+   "windowEnd": 10,
+   "url": "https://www.hrssgz.gov.cn",
+   "note": "广州市考单独组织，待遇在省内最高，竞争也最激烈。",
+   "tags": [
+    "市考",
+    "广州"
+   ],
+   "jobLink": false
+  },
+  {
+   "id": "sz-civil",
+   "company": "深圳市公务员（市考）",
+   "sub": "公务员",
+   "channel": "exam",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "sz",
+   "city": "深圳",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "法学",
+    "经济学",
+    "计算机"
+   ],
+   "window": "公告 11-12 月 / 笔试 12 月",
+   "windowEnd": 12,
+   "url": "https://hrss.sz.gov.cn",
+   "note": "深圳市考待遇最高，竞争最激烈，部分岗位限研究生。",
+   "tags": [
+    "市考",
+    "深圳"
+   ],
+   "jobLink": false
+  }
+ ]
+}

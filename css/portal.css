@@ -1,0 +1,657 @@
+/* ==========================================================
+   门户首页 · 政务/高校官网风格（复审修正版）
+   修正：模块标题栏去深蓝实心、焦点区改双栏、补 .dot 样式
+   ========================================================== */
+
+.portal {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 16px 20px 34px;
+}
+
+/* ---------------- 焦点区：照片铺满 + 文字压底部渐变 ---------------- */
+.focus {
+  position: relative;
+  min-height: 420px;
+    display: flex;
+  align-items: flex-end;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+/* 遮罩：先铺满一层底色，任何角落都不存在「零遮罩」区域，
+   再叠左右与上下渐变做层次。旧版顶部只有 .05、右端为 0，
+   亮天空一透出来就像没盖住。 */
+.focus::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    /* 兜底满铺：保证全图至少 26% 压暗 */
+    linear-gradient(rgba(9,20,36,.26), rgba(9,20,36,.26)),
+    /* 左深右浅 */
+    linear-gradient(90deg,
+      rgba(9,20,36,.82) 0%,
+      rgba(9,20,36,.66) 28%,
+      rgba(9,20,36,.34) 56%,
+      rgba(9,20,36,.12) 80%,
+      rgba(9,20,36,0) 100%),
+    /* 上浅下深，过渡单调无突变 */
+    linear-gradient(180deg,
+      rgba(9,20,36,0) 0%,
+      rgba(9,20,36,.10) 34%,
+      rgba(9,20,36,.30) 62%,
+      rgba(9,20,36,.62) 84%,
+      rgba(9,20,36,.78) 100%);
+}
+.focus-in {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 34px 36px 30px;
+}
+.focus .tag-line {
+  font-size: 11.5px;
+  color: #a8c4e0;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+.focus h1 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 10px rgba(0,0,0,.45);
+}
+.focus .lead {
+  font-size: 13.5px;
+  color: #e2ecf6;
+  text-shadow: 0 1px 6px rgba(0,0,0,.5);
+  line-height: 1.8;
+  max-width: 620px;
+  margin-bottom: 16px;
+}
+.focus-stats {
+  display: flex;
+  gap: 44px;
+  margin-bottom: 18px;
+}
+.focus-stats div b {
+  display: block;
+  font-size: 23px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.focus-stats div span { font-size: 12px; color: #a8c4e0; }
+
+.focus-links { display: flex; flex-wrap: wrap; }
+.focus-links a {
+  font-size: 13px;
+  padding: 8px 22px;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.32);
+  border-right: 0;
+  color: #fff;
+  letter-spacing: .5px;
+  transition: .15s;
+  backdrop-filter: blur(2px);
+}
+.focus-links a:last-child { border-right: 1px solid rgba(255,255,255,.32); }
+.focus-links a:hover { background: #fff; color: var(--blue); text-decoration: none; }
+
+/* ---------------- 性质快筛 chip ---------------- */
+.chipbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 10px 16px;
+  margin-bottom: 16px;
+}
+.chipbar .lb {
+  font-size: 12px;
+  color: #666666;
+  margin-right: 4px;
+}
+.chip {
+  font-size: 12.5px;
+  padding: 3px 14px;
+  border: 1px solid #dcdfe3;
+  color: #4d4d4d;
+  background: #fff;
+  transition: .14s;
+}
+.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+.chip b { font-weight: 600; margin-left: 5px; font-variant-numeric: tabular-nums; }
+.chip.on { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+/* ---------------- 模块网格 ---------------- */
+.mod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: start;
+}
+
+.mod {
+  background: #fff;
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+/* 标题栏：白底 + 左侧蓝竖线（不再用深蓝实心块） */
+.mod-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 18px 12px;
+  height: auto;
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  position: relative;
+}
+.mod-hd::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 17px;
+  width: 4px; height: 17px;
+  background: var(--blue);
+}
+.mod-hd h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: .5px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.mod-hd h3 .cnt {
+  font-size: 12px;
+  font-weight: 400;
+  color: #999999;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.mod-hd a {
+  font-size: 12px;
+  color: #6b6b6b;
+  white-space: nowrap;
+}
+.mod-hd a:hover { color: var(--blue); text-decoration: none; }
+
+.mod-body { padding: 4px 0 8px; }
+
+/* 列表行 */
+.mi {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  font-size: 13px;
+  color: var(--ink);
+  border-bottom: 1px dashed var(--line-lt);
+  position: relative;
+}
+.mi:last-child { border-bottom: 0; }
+.mi::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  width: 3px; height: 3px;
+  background: #c9cdd2;
+}
+.mi:hover { background: #f5f8fc; text-decoration: none; }
+.mi:hover .nm { color: var(--blue); }
+.mi .nm {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 央国企标记（修正：原来缺样式） */
+.mi .dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--blue);
+  opacity: .45;
+  flex-shrink: 0;
+}
+/* 实习门槛标记 */
+.mi .dot-x {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  line-height: 1.7;
+  padding: 0 6px;
+  background: #f4f6f8;
+  color: #4d4d4d;
+}
+
+/* ---------------- 通栏 ---------------- */
+.mod.wide { grid-column: 1 / -1; margin-bottom: 16px; }
+
+/* ---------------- 日历条 ---------------- */
+.cal-strip .evrow { padding: 9px 16px; }
+
+/* ---------------- 响应式 ---------------- */
+@media (max-width: 1180px) {
+  .mod-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .portal { padding: 12px 12px 26px; }
+  .focus { min-height: 360px; background-position: center 24%; }
+  .focus-in { padding: 20px 18px 24px; }
+  .focus h1 { font-size: 19px; letter-spacing: .5px; }
+  .focus .lead { font-size: 12.5px; margin-bottom: 12px; }
+  .focus-stats { gap: 30px; margin-bottom: 14px; }
+  .focus-stats div b { font-size: 20px; }
+  .focus-links a { font-size: 12.5px; padding: 7px 15px; }
+  .mod-grid { gap: 12px; margin-bottom: 12px; }
+  .chipbar { padding: 8px 12px; }
+}
+
+@media (max-width: 720px) {
+  .mod-grid { grid-template-columns: 1fr; gap: 10px; }
+  .mod-hd { height: 40px; padding: 0 14px; }
+  .mod-hd::before { top: 12px; height: 14px; }
+  .mi { padding: 8px 14px; }
+  .mi::before { left: 7px; }
+}
+
+/* ================= 焦点区轮播 ================= */
+.focus { background: #1a3f96; }
+.slides { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.slide {
+  position: absolute; inset: 0;
+  background-size: cover;
+  background-position: center 30%;
+  opacity: 0;
+  transition: opacity .9s ease;
+}
+.slide.on { opacity: 1; }
+.focus::before { z-index: 1; }
+.focus-in { z-index: 3; }
+
+.slide-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 38px; height: 56px; z-index: 4;
+  background: rgba(0,0,0,.22);
+  border: 0; color: #fff; font-size: 26px; line-height: 1;
+  cursor: pointer; opacity: 0; transition: .2s;
+  font-family: Georgia, serif;
+}
+.focus:hover .slide-arrow { opacity: 1; }
+.slide-arrow:hover { background: rgba(0,0,0,.45); }
+.slide-arrow.prev { left: 0; }
+.slide-arrow.next { right: 0; }
+
+.slide-dots {
+  position: absolute; right: 26px; bottom: 22px; z-index: 4;
+  display: flex; gap: 8px;
+}
+.slide-dots i {
+  width: 26px; height: 3px; background: rgba(255,255,255,.38);
+  cursor: pointer; transition: .25s; display: block;
+}
+.slide-dots i:hover { background: rgba(255,255,255,.65); }
+.slide-dots i.on { background: #fff; }
+
+/* 列表右侧地区 + 央国企小标 */
+.mi .mt {
+  font-size: 11.5px;
+  color: #999;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+.mi .soe-mark {
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1;
+  color: #204bb0;
+  border: 1px solid #c3d3ec;
+  background: #eef3fb;
+  padding: 0 3px;
+  margin-left: 5px;
+  vertical-align: 1px;
+  font-weight: 400;
+}
+
+/* ==========================================================
+   首页视觉重构 · 简约版
+   ========================================================== */
+
+/* 模块网格改为自适应：几列由宽度自己算，不再写死 3 列 + span 补丁 */
+.mod-grid,
+#mod-grid,
+#mod-extra {
+  grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
+  gap: 14px;
+}
+
+.mod {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  overflow: hidden;
+  transition: box-shadow .18s ease;
+}
+.mod:hover { box-shadow: 0 4px 16px rgba(21,24,28,.06); border-color: #dfe2e7; }
+
+.mod-hd {
+  height: auto; padding: 13px 16px 11px;
+  background: transparent;
+  border-bottom: 1px solid var(--line-lt);
+  display: flex; align-items: baseline; justify-content: space-between;
+}
+.mod-hd h3 { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: .5px; }
+.mod-hd::before { display: none; }
+.mod-hd a { font-size: 11.5px; color: var(--ink4); letter-spacing: .3px; }
+.mod-hd a:hover { color: var(--blue); text-decoration: none; }
+.mod-hd .cnt {
+  font-size: 11px; color: var(--ink4); font-weight: 400;
+  margin-left: 6px; letter-spacing: .5px;
+}
+
+.mod-body { padding: 4px 0 6px; }
+.mi {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  padding: 7px 16px; font-size: 12.5px; color: var(--ink2);
+  border: 0;
+}
+.mi::before { display: none; }
+.mi:hover { background: var(--blue-light); color: var(--blue); text-decoration: none; }
+.mi .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mi .mt, .mi .dot-x { color: var(--ink4); font-size: 11px; flex-shrink: 0; }
+.soe-mark {
+  font-style: normal; font-size: 9.5px; color: var(--blue);
+  border: 1px solid #c9d5e4; border-radius: 2px;
+  padding: 0 3px; margin-left: 4px; vertical-align: 1px;
+}
+
+/* 快筛 chip */
+.chipbar {
+  background: #fff; border: 1px solid var(--line); border-radius: 4px;
+  padding: 11px 16px; margin-bottom: 14px;
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+.chipbar .lb { font-size: 11.5px; color: var(--ink4); letter-spacing: .5px; margin-right: 2px; }
+.chip {
+  border: 1px solid var(--line); border-radius: 2px;
+  padding: 4px 12px; font-size: 12px; color: var(--ink2); background: #fff;
+}
+.chip b { margin-left: 6px; color: var(--ink4); font-weight: 400; }
+.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+.chip:hover b { color: var(--blue); }
+
+/* 首屏大图 */
+.focus { border-radius: 4px; overflow: hidden; }
+.focus-in { background: linear-gradient(90deg, rgba(10,16,24,.78) 0%, rgba(10,16,24,.52) 46%, rgba(10,16,24,.12) 100%); }
+.focus-main .tag-line {
+  font-size: 11px; letter-spacing: 2px; color: rgba(255,255,255,.72);
+  border: 0; padding: 0; margin-bottom: 14px;
+}
+.focus-main h1 {
+  font-size: 34px; font-weight: 600; letter-spacing: 2px; line-height: 1.3;
+  color: #fff;
+}
+.focus-main .lead {
+  font-size: 13px; color: rgba(255,255,255,.78);
+  line-height: 1.85; margin-top: 14px; max-width: 560px;
+}
+.focus-stats { display: flex; gap: 34px; margin-top: 24px; }
+.focus-stats div b { font-size: 26px; font-weight: 500; color: #fff; letter-spacing: .5px; }
+.focus-stats div span { font-size: 11.5px; color: rgba(255,255,255,.62); letter-spacing: .5px; }
+.focus-links a {
+  border: 1px solid rgba(255,255,255,.42); border-radius: 2px;
+  color: #fff; background: transparent; font-size: 12.5px; letter-spacing: .5px;
+}
+.focus-links a:hover { background: #fff; color: var(--blue); text-decoration: none; border-color: #fff; }
+.slide-dots i { background: rgba(255,255,255,.4); }
+.slide-dots i.on { background: #fff; }
+.slide-arrow { color: rgba(255,255,255,.8); }
+
+/* 合作位 */
+.adbox {
+  border: 1px dashed var(--line); border-radius: 4px;
+  background: #fff; padding: 18px 22px;
+}
+.adbox .k { font-size: 10.5px; color: var(--ink4); letter-spacing: 1.5px; }
+.adbox .t { font-size: 14px; font-weight: 600; color: var(--ink); margin-top: 5px; letter-spacing: .5px; }
+.adbox .d { font-size: 12px; color: var(--ink3); margin-top: 3px; }
+.adbox .btn-s { border-color: var(--line); color: var(--ink2); border-radius: 2px; }
+.adbox .btn-s:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+
+/* 首页日历条 */
+.cal-strip { border-radius: 0; }
+
+/* 通栏后：首屏文字左边缘对齐下方 1360 内容区 */
+.focus-in {
+  padding-left: max(20px, calc((100vw - 1320px) / 2)) !important;
+  padding-right: max(20px, calc((100vw - 1320px) / 2)) !important;
+  padding-top: 40px;
+  padding-bottom: 34px;
+}
+.focus-main { max-width: 660px; }
+.focus-main .lead { max-width: 620px; }
+
+@media (max-width: 1400px) {
+  .focus-in { padding-left: 24px !important; padding-right: 24px !important; }
+}
+
+/* 照片纵向取景微调：让校门主体更居中 */
+
+/* ==========================================================
+   首屏定稿（本文件最后，确保覆盖前面所有旧声明）
+   遮罩三层：满铺兜底 + 左右 + 上下，任何角落都不会「零遮罩」
+   ========================================================== */
+.focus {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-bottom: 22px;
+  min-height: 460px;
+  border-radius: 0;
+}
+.focus::before {
+  width: 100%; height: 100%;
+  border-radius: 0;
+  /* 第五版定稿：只有一层纯色，零渐变。
+     任何渐变（横向或纵向）都会在亮照片上形成「某块更亮」的观感，
+     而这一版每个像素的遮罩值完全相同，不存在局部漏盖的可能。
+     文字可读性由白字 + 投影保证。 */
+  background: rgba(10,16,26,.64);
+}
+
+/* 取景：校门与水面一起入画 */
+
+@media (max-width: 860px) {
+  .focus { min-height: 400px; }
+}
+
+/* 取景上移：让校门匾额完整入画 */
+
+/* ---------------- 简约化：减少框线，用留白分层 ---------------- */
+.chipbar {
+  border: 0; background: #fff; border-radius: 12px;
+  padding: 12px 18px;
+  box-shadow: 0 1px 2px rgba(21,24,28,.03);
+}
+.chip { border-radius: 8px; border-color: #eceef1; background: #fafbfc; }
+.chip:hover { background: #f2f5f9; border-color: #dde3ec; }
+
+.mod {
+  border: 0; border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(21,24,28,.04);
+}
+.mod:hover { box-shadow: 0 6px 22px rgba(21,24,28,.07); border: 0; }
+.mod-hd { border-bottom-color: #f2f3f5; padding: 15px 18px 13px; }
+.mod-hd h3 { font-size: 13.5px; letter-spacing: .2px; }
+.mi { padding: 8px 18px; border-radius: 0; }
+.mi:hover { background: #f6f8fb; }
+
+/* 快筛条与首屏之间的呼吸 */
+.chipbar { margin-bottom: 18px; }
+
+/* ==========================================================
+   视觉收敛 · 去模板感（2026-12 重做）
+   要点：字号层级收敛、按钮独立圆角、减少硬线与色块
+   ========================================================== */
+
+/* 标识区：去掉方框，改柔和圆角 + 浅底 */
+.site-id .emblem {
+  border: 0; border-radius: 10px;
+  background: #f2f5f9; color: var(--blue);
+  width: 36px; height: 36px;
+}
+.site-id .txt b { font-size: 16.5px; letter-spacing: .8px; font-weight: 600; }
+.site-id .txt span { font-size: 11.5px; color: #9aa1a9; letter-spacing: .3px; }
+
+/* 导航：收窄间距，下划线更短更轻 */
+.mainnav a { padding: 13px 16px; font-size: 13.5px; letter-spacing: .3px; }
+.mainnav a.on { font-weight: 500; }
+
+/* 公告条：单行、极小字，不抢视觉 */
+.notice { font-size: 11.5px; }
+.notice .in { padding: 7px 24px; }
+.notice a { color: #8d939b; }
+
+/* 首屏文字：降低字重与字号，去掉「设计感过剩」 */
+.focus .tag-line {
+  font-size: 11px; letter-spacing: 1.6px;
+  color: rgba(255,255,255,.60); margin-bottom: 12px;
+}
+.focus h1 {
+  font-size: 30px; font-weight: 600; letter-spacing: .5px;
+  line-height: 1.35; margin-bottom: 10px;
+}
+.focus .lead {
+  font-size: 13px; color: rgba(255,255,255,.80);
+  line-height: 1.85; max-width: 600px; margin-bottom: 20px;
+}
+.focus-stats { gap: 40px; margin-bottom: 20px; }
+.focus-stats div b { font-size: 24px; font-weight: 500; letter-spacing: .5px; }
+.focus-stats div span { font-size: 11.5px; color: rgba(255,255,255,.55); }
+
+/* 按钮：从连排工具栏改成独立圆角按钮 */
+.focus-links { gap: 10px; }
+.focus-links a {
+  border: 1px solid rgba(255,255,255,.28); border-radius: 9px;
+  background: rgba(255,255,255,.07); padding: 8px 20px;
+  font-size: 12.5px; backdrop-filter: blur(3px);
+}
+.focus-links a:last-child { border-right: 1px solid rgba(255,255,255,.28); }
+.focus-links a:hover { background: #fff; color: var(--blue); border-color: #fff; }
+
+/* 快筛条：弱化成一行说明，不是工具栏 */
+.chipbar { padding: 11px 18px; border-radius: 12px; }
+.chipbar .lb { font-size: 11.5px; color: #a0a6ae; letter-spacing: .5px; }
+.chip { font-size: 12px; padding: 4px 12px; border-radius: 7px; }
+
+/* 模块卡：白底浅影，标题更轻 */
+.mod { border-radius: 14px; box-shadow: 0 1px 2px rgba(21,24,28,.04); }
+.mod-hd { padding: 15px 18px 12px; }
+.mod-hd h3 { font-weight: 500; letter-spacing: .2px; }
+.mod-hd a { font-size: 11px; }
+.mi { font-size: 12.5px; padding: 8px 18px; }
+
+/* 区块之间加呼吸 */
+.mod-grid { gap: 16px; }
+.mod.wide { margin-bottom: 16px !important; }
+
+/* 模块标题右端箭头：比「更多+」更轻 */
+.mod-hd a { font-size: 13px; color: #c2c8d0; letter-spacing: 0; }
+.mod-hd a:hover { color: var(--blue); }
+.mod-hd .cnt { color: #b9bfc7; font-size: 11px; }
+
+/* 窄屏两列时，最后一张卡拉满，避免右下留空 */
+@media (max-width: 720px) {
+  #mod-grid > .mod:nth-child(5),
+  #mod-extra > .mod:nth-child(3) { grid-column: 1 / -1; }
+}
+
+/* ==========================================================
+   首屏结构修正（第三版，2026-12-10 19:40）
+   1) 移出 .portal 容器：不再用 100vw hack，彻底消除滚动条导致的 7.5px 偏移
+   2) 关掉 .focus-in 自带的横向渐变 —— 它只覆盖文字块那一段高度，
+      在 y≈316 处形成一条硬边，这才是「遮罩没盖全」的真正来源
+   3) 遮罩右端补到 0.20，亮天空不再透出来
+   ========================================================== */
+.portal { padding-top: 0; }
+
+.focus {
+  margin: 0 0 20px;
+  width: 100%;
+  min-height: 460px;
+  border-radius: 0;
+}
+.focus-in {
+  background: none !important;
+  padding-top: 46px;
+  padding-bottom: 40px;
+  padding-left: max(24px, calc((100% - 1360px) / 2 + 20px));
+  padding-right: max(24px, calc((100% - 1360px) / 2 + 20px));
+}
+@media (max-width: 1400px) {
+  .focus-in {
+    padding-left: 26px !important;
+    padding-right: 26px !important;
+  }
+}
+
+/* 图片不重复平铺，避免极端宽度下出现接缝 */
+.slide { background-repeat: no-repeat; }
+
+/* 文字压在复杂照片上，需要极轻投影保证可读——这不是装饰，是功能性 */
+.focus .lead { text-shadow: 0 1px 3px rgba(0,0,0,.34); color: rgba(255,255,255,.88); }
+.focus h1 { text-shadow: 0 2px 8px rgba(0,0,0,.30); }
+.focus-stats div b { text-shadow: 0 1px 4px rgba(0,0,0,.30); }
+
+/* 取景唯一入口：以后只改这两行，不要再往上面加 background-position */
+.slide { background-position: center 34%; }
+@media (max-width: 860px) { .slide, .slides { background-position: center 36%; } }
+
+/* 首页「按专业找」入口 */
+.major-entry {
+  display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+  background: #f4f7fb; border-radius: 12px;
+  padding: 13px 18px; margin-bottom: 16px;
+  text-decoration: none;
+}
+.major-entry:hover { background: #eef3fa; text-decoration: none; }
+.me-k { font-size: 12.5px; color: #5b626b; }
+.me-t { font-size: 12.5px; color: #1d3f63; font-weight: 600; }
+.me-s { font-size: 11.5px; color: #a3aab3; }
+@media (max-width: 600px) { .me-s { display: none; } }
+
+/* 首页入口条定稿（放在 portal.css 末尾，确保覆盖本文件前面的旧声明）
+   上一版写在 style.css 里，被本文件同权重规则压掉了，所以看着像没有卡片 */
+.major-entry {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  background: #fff; border: 1px solid #eceef1; border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(21,24,28,.04);
+  padding: 15px 18px; margin-bottom: 16px;
+  text-decoration: none;
+}
+.major-entry .me-k { font-size: 12.5px; color: #5b626b; }
+.major-entry .me-t {
+  font-size: 12.5px; color: #1c3d6e; font-weight: 600;
+  text-decoration: none; white-space: nowrap;
+  padding-left: 12px; border-left: 1px solid #e6e8ec;
+}
+.major-entry .me-t:first-of-type { border-left: 0; padding-left: 0; }
+.major-entry .me-t:hover { text-decoration: underline; }
+.major-entry .me-hot { color: #a8433f; }
+.major-entry .me-s { font-size: 11.5px; color: #b3b9c0; margin-left: auto; white-space: nowrap; }
+@media (max-width: 900px) { .major-entry .me-s { display: none; } }

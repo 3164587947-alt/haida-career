@@ -1,0 +1,1852 @@
+{
+ "channel": "intern",
+ "label": "实习",
+ "updated": "2026-12-10",
+ "items": [
+  {
+   "id": "it-pwc-winter",
+   "company": "普华永道 PwC · 寒假实习（审计助理）",
+   "sub": "四大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计",
+    "经济学"
+   ],
+   "window": "网申 10-11 月，实习 1-2 月",
+   "windowEnd": 11,
+   "url": "https://www.pwccn.com",
+   "note": "四大中实习岗位最多的一档。寒假审计旺季用人量大，门槛低于暑期，表现好可拿 return offer。",
+   "tags": [
+    "四大",
+    "寒假实习",
+    "审计"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-dtt-winter",
+   "company": "德勤 Deloitte · 寒假实习",
+   "sub": "四大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计",
+    "信息系统"
+   ],
+   "window": "网申 10-11 月，实习 1-2 月",
+   "windowEnd": 11,
+   "url": "https://www.deloitte.com/cn",
+   "note": "审计与咨询线都开放寒假实习。咨询线名额少、要求高，审计线是主要入口。",
+   "tags": [
+    "四大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-ey-winter",
+   "company": "安永 EY · 寒假实习",
+   "sub": "四大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "税务",
+    "经济学"
+   ],
+   "window": "网申 10-11 月，实习 1-2 月",
+   "windowEnd": 11,
+   "url": "https://www.ey.com/zh_cn",
+   "note": "四大里对本科相对友好的一家。广州分所寒假用人较多，税务线也有名额。",
+   "tags": [
+    "四大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-kpmg-winter",
+   "company": "毕马威 KPMG · 寒假实习",
+   "sub": "四大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "经济学",
+    "金融学"
+   ],
+   "window": "网申 10-11 月，实习 1-2 月",
+   "windowEnd": 11,
+   "url": "https://kpmg.com/cn",
+   "note": "深圳分所业务量大，寒假实习名额相对多。笔试含逻辑与数字推理。",
+   "tags": [
+    "四大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-pwc-summer",
+   "company": "普华永道 PwC · 暑期实习",
+   "sub": "四大·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳/上海",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 3-4 月，实习 7-8 月",
+   "windowEnd": 4,
+   "url": "https://www.pwccn.com",
+   "note": "竞争比寒假实习激烈，通常面向大三。实习期表现优秀可提前锁定秋招 offer。",
+   "tags": [
+    "四大",
+    "暑期实习"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-dtt-summer",
+   "company": "德勤 Deloitte · 暑期实习",
+   "sub": "四大·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "经济学"
+   ],
+   "window": "网申 3-4 月，实习 7-8 月",
+   "windowEnd": 4,
+   "url": "https://www.deloitte.com/cn",
+   "note": "暑期实习含咨询方向，是进德勤咨询的主要通道，要求高于审计线。",
+   "tags": [
+    "四大",
+    "暑期实习",
+    "咨询"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-ey-summer",
+   "company": "安永 EY · 暑期实习",
+   "sub": "四大·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "税务"
+   ],
+   "window": "网申 3-4 月，实习 7-8 月",
+   "windowEnd": 4,
+   "url": "https://www.ey.com/zh_cn",
+   "note": "暑期实习是安永秋招的主要来源，转正率较高。",
+   "tags": [
+    "四大",
+    "暑期实习"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-kpmg-summer",
+   "company": "毕马威 KPMG · 暑期实习",
+   "sub": "四大·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "金融学"
+   ],
+   "window": "网申 3-4 月，实习 7-8 月",
+   "windowEnd": 4,
+   "url": "https://kpmg.com/cn",
+   "note": "名额少于寒假，多为大三学生，面试含案例讨论。",
+   "tags": [
+    "四大",
+    "暑期实习"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-bdo-winter",
+   "company": "立信会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "上海/广州/深圳",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.bdo.com.cn",
+   "note": "内资所收入第一，寒假实习门槛明显低于四大，大二就能投。是攒第一段实习经历的首选。",
+   "tags": [
+    "八大",
+    "寒假实习",
+    "门槛友好"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-tianjian-winter",
+   "company": "天健会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "sz",
+   "city": "杭州/深圳/广州",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.pccpa.cn",
+   "note": "IPO 业务量内资所第一，寒假跟着做年审项目，实务强度大、学东西快。",
+   "tags": [
+    "八大",
+    "寒假实习",
+    "IPO"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-swhy-winter",
+   "company": "信永中和会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "北京/广州/深圳",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.shinewing.com",
+   "note": "全国分所多，广州有分所。寒假实习以审计助理为主，上手快。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-dahua-winter",
+   "company": "大华会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "sz",
+   "city": "北京/深圳/广州",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.dahuacpa.com",
+   "note": "深圳分所业务量较大，寒假实习名额相对多。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-gt-winter",
+   "company": "致同会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "北京/广州/深圳",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.grantthornton.cn",
+   "note": "Grant Thornton 中国成员所，国际网络 + 本土业务，寒假实习有转正机会。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-tzcpa-winter",
+   "company": "天职国际会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "北京/深圳/广州",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.tzcpa.com",
+   "note": "总部北京，华南有分所。寒假年审季用人多。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-zszh-winter",
+   "company": "中审众环会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "sz",
+   "city": "武汉/深圳/广州",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.zszhcpa.com",
+   "note": "中部起家，华南有分所。寒假实习生多跟项目组跑现场。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-daxin-winter",
+   "company": "大信会计师事务所 · 寒假实习",
+   "sub": "八大·寒假实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "北京/广州/深圳",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "会计学",
+    "财务管理",
+    "审计"
+   ],
+   "window": "网申 11-12 月，实习 1-2 月",
+   "windowEnd": 12,
+   "url": "https://www.daxincpa.com",
+   "note": "分所覆盖广，寒假实习门槛低，适合大一大二起步。",
+   "tags": [
+    "八大",
+    "寒假实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-citic-ib",
+   "company": "中信证券 · 投行/研究所日常实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "sz",
+   "city": "深圳/北京/上海",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "法学"
+   ],
+   "window": "全年滚动，暑期集中",
+   "windowEnd": 0,
+   "url": "https://www.citics.com",
+   "note": "券商一哥，日常实习主要做研报数据与项目底稿。门槛高，通常要求硕士或重点本科。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "投行"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-cicc-ib",
+   "company": "中金公司 · 投行/研究日常实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "cn",
+   "city": "北京/上海/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "数学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.cicc.com",
+   "note": "门槛最高的一档，实习留用是进中金的主要路径。本科机会很少。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "投行"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-gf-ib",
+   "company": "广发证券 · 研究所/投行日常实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "数学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://job.gf.com.cn/",
+   "note": "总部广州，广东本地院校机会最多。日常实习写研报、做数据，可邮件投递。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "广州"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-cms-ib",
+   "company": "招商证券 · 研究所日常实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "sz",
+   "city": "深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "计算机"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.cmschina.com",
+   "note": "招商局旗下，深圳本地机会多。研究所与财富管理条线都招实习生。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "深圳"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-gtja-ib",
+   "company": "国泰海通证券 · 研究所/投行实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "cn",
+   "city": "上海/深圳/广州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "数学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.gtja.com",
+   "note": "合并后总资产居行业首位。研究所有日常实习名额，分支机构门槛较低。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "头部"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-htsc-ib",
+   "company": "华泰证券 · 金融科技/研究实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "cn",
+   "city": "南京/上海/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "计算机",
+    "数学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.htsc.com",
+   "note": "金融科技投入大，计算机+金融复合背景的实习生需求多。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "金融科技"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-guosen-ib",
+   "company": "国信证券 · 分支机构/研究所实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "sz",
+   "city": "深圳/广东各地市",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.guosen.com.cn",
+   "note": "深圳国资控股老牌券商，分支机构实习门槛相对友好，本科生可投。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "深圳"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-csc-ib",
+   "company": "中信建投证券 · 投行日常实习",
+   "sub": "券商·日常实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "cn",
+   "city": "北京/上海/深圳",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "法学"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.csc108.com",
+   "note": "投行业务强，日常实习主要协助 IPO 项目底稿与财务核查。",
+   "tags": [
+    "券商",
+    "日常实习",
+    "投行"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-icbc-summer",
+   "company": "中国工商银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "计算机"
+   ],
+   "window": "网申 4-6 月，实习 7-8 月",
+   "windowEnd": 6,
+   "url": "https://www.icbc.com.cn",
+   "note": "招聘量最大的银行之一，暑期实习遍布省内各地市分行。表现好可免笔试进秋招。",
+   "tags": [
+    "银行",
+    "暑期实习",
+    "转正通道"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-abc-summer",
+   "company": "中国农业银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "gd",
+   "city": "广东各县市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学",
+    "农学"
+   ],
+   "window": "网申 4-6 月，实习 7-8 月",
+   "windowEnd": 6,
+   "url": "https://www.abchina.com",
+   "note": "县域网点多，湛江各区县支行都有实习名额，本地生源优势明显。",
+   "tags": [
+    "银行",
+    "暑期实习",
+    "县域"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-boc-summer",
+   "company": "中国银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "国际经济与贸易",
+    "英语"
+   ],
+   "window": "网申 4-6 月，实习 7-8 月",
+   "windowEnd": 6,
+   "url": "https://www.boc.cn",
+   "note": "外汇业务强，国际业务条线的实习对英语有要求。",
+   "tags": [
+    "银行",
+    "暑期实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-ccb-summer",
+   "company": "中国建设银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "金融学",
+    "会计学",
+    "土木工程",
+    "计算机"
+   ],
+   "window": "网申 4-6 月，实习 7-8 月",
+   "windowEnd": 6,
+   "url": "https://www.ccb.com",
+   "note": "除金融岗外，造价与工程类岗位也招实习生，工科背景可关注。",
+   "tags": [
+    "银行",
+    "暑期实习",
+    "工科友好"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-bocom-summer",
+   "company": "交通银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "soe",
+   "region": "gd",
+   "city": "广东各地市",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "会计学"
+   ],
+   "window": "网申 4-6 月，实习 7-8 月",
+   "windowEnd": 6,
+   "url": "https://www.bankcomm.com",
+   "note": "六大行里规模略小，竞争相对温和。",
+   "tags": [
+    "银行",
+    "暑期实习"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-cmb-summer",
+   "company": "招商银行 · 暑期实习生",
+   "sub": "银行·暑期实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "private",
+   "region": "sz",
+   "city": "深圳/广东各地市",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "金融学",
+    "经济学",
+    "市场营销",
+    "计算机"
+   ],
+   "window": "网申 3-5 月，实习 7-8 月",
+   "windowEnd": 5,
+   "url": "https://www.cmbchina.com",
+   "note": "零售之王，暑期实习是进入招行最主要的通道，待遇在股份行里靠前。",
+   "tags": [
+    "银行",
+    "暑期实习",
+    "股份行"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-tencent",
+   "company": "腾讯 · 日常/暑期实习",
+   "sub": "互联网·日常实习",
+   "channel": "intern",
+   "majorGroup": "elec",
+   "nature": "private",
+   "region": "sz",
+   "city": "深圳/广州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "计算机",
+    "软件工程",
+    "设计",
+    "市场营销"
+   ],
+   "window": "全年滚动，暑期 3-4 月网申",
+   "windowEnd": 0,
+   "url": "https://join.qq.com",
+   "note": "深圳总部。技术、产品、设计、市场多线都招实习生，暑期实习转正是进腾讯的主通道。",
+   "tags": [
+    "互联网",
+    "大厂",
+    "日常实习"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-bytedance",
+   "company": "字节跳动 · 日常/暑期实习",
+   "sub": "互联网·日常实习",
+   "channel": "intern",
+   "majorGroup": "elec",
+   "nature": "private",
+   "region": "cn",
+   "city": "北京/上海/深圳/广州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "计算机",
+    "软件工程",
+    "数学",
+    "市场营销",
+    "新闻传播"
+   ],
+   "window": "全年滚动，暑期 3-4 月",
+   "windowEnd": 0,
+   "url": "https://job.bytedance.com/",
+   "note": "招聘节奏快，广州、深圳有办公点。非技术岗（运营、商业化）也大量招实习生。",
+   "tags": [
+    "互联网",
+    "大厂",
+    "日常实习"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-netease",
+   "company": "网易 · 游戏/日常实习",
+   "sub": "互联网·日常实习",
+   "channel": "intern",
+   "majorGroup": "elec",
+   "nature": "private",
+   "region": "gz",
+   "city": "广州/杭州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "计算机",
+    "软件工程",
+    "美术",
+    "音乐",
+    "市场营销"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://hr.163.com",
+   "note": "网易游戏总部在广州。策划、程序、美术、音频都招实习生，作品集比简历重要。",
+   "tags": [
+    "互联网",
+    "游戏",
+    "广州"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-meituan",
+   "company": "美团 · 日常实习",
+   "sub": "互联网·日常实习",
+   "channel": "intern",
+   "majorGroup": "elec",
+   "nature": "private",
+   "region": "cn",
+   "city": "北京/上海/深圳/广州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "计算机",
+    "数学",
+    "物流管理",
+    "市场营销"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://zhaopin.meituan.com",
+   "note": "本地生活业务线广，运营与供应链方向的实习岗位多。",
+   "tags": [
+    "互联网",
+    "本地生活"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-alibaba",
+   "company": "阿里巴巴 · 日常实习",
+   "sub": "互联网·日常实习",
+   "channel": "intern",
+   "majorGroup": "elec",
+   "nature": "private",
+   "region": "cn",
+   "city": "杭州/深圳/广州",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "计算机",
+    "软件工程",
+    "数学",
+    "市场营销"
+   ],
+   "window": "全年滚动，暑期 3-4 月",
+   "windowEnd": 0,
+   "url": "https://talent.alibaba.com",
+   "note": "电商与云计算双主业，暑期实习是校招主要入口。",
+   "tags": [
+    "互联网",
+    "电商"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-pg",
+   "company": "宝洁 P&G · 暑期实习生",
+   "sub": "快消·管培实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "gz",
+   "city": "广州/北京/上海",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "市场营销",
+    "经济学"
+   ],
+   "window": "网申 3-5 月，实习 7-8 月",
+   "windowEnd": 5,
+   "url": "https://www.pgcareers.com",
+   "note": "快消管培的标杆，不限专业。暑期实习是宝洁管培生的唯一入口，竞争激烈。",
+   "tags": [
+    "快消",
+    "管培",
+    "不限专业"
+   ],
+   "jobLink": true,
+   "level": "核心"
+  },
+  {
+   "id": "it-unilever",
+   "company": "联合利华 · 暑期实习生",
+   "sub": "快消·管培实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "cn",
+   "city": "上海/广州",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "市场营销",
+    "供应链管理"
+   ],
+   "window": "网申 3-5 月，实习 7-8 月",
+   "windowEnd": 5,
+   "url": "https://www.unilever.com.cn",
+   "note": "市场与供应链方向都招，管培生项目成熟。",
+   "tags": [
+    "快消",
+    "管培"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-mars",
+   "company": "玛氏 Mars · 暑期实习生",
+   "sub": "快消·管培实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "cn",
+   "city": "上海/广州",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "市场营销",
+    "食品科学"
+   ],
+   "window": "网申 3-5 月，实习 7-8 月",
+   "windowEnd": 5,
+   "url": "https://www.mars.com",
+   "note": "管培待遇在快消里靠前。食品专业可关注研发与供应链方向。",
+   "tags": [
+    "快消",
+    "管培",
+    "食品"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-loreal",
+   "company": "欧莱雅 · 暑期实习生",
+   "sub": "快消·管培实习",
+   "channel": "intern",
+   "majorGroup": "finance",
+   "nature": "foreign",
+   "region": "cn",
+   "city": "上海/广州",
+   "grades": [
+    "2027"
+   ],
+   "majors": [
+    "不限专业",
+    "市场营销",
+    "化学"
+   ],
+   "window": "网申 3-5 月，实习 7-8 月",
+   "windowEnd": 5,
+   "url": "https://www.loreal.com",
+   "note": "含市场、供应链、研发多方向，美妆行业实习经历加分明显。",
+   "tags": [
+    "快消",
+    "美妆"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-luxshare",
+   "company": "立讯精密 · 工程技术实习",
+   "sub": "制造·工程实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "private",
+   "region": "dg",
+   "city": "东莞/昆山",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "机械",
+    "电子信息",
+    "自动化",
+    "工业工程"
+   ],
+   "window": "暑期与寒假，企业直招",
+   "windowEnd": 0,
+   "url": "https://www.luxshare-ict.com",
+   "note": "苹果供应链核心代工厂，工程技术岗实习门槛不高，能接触真实产线。",
+   "tags": [
+    "制造",
+    "珠三角",
+    "工程"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-midea",
+   "company": "美的集团 · 工程技术实习",
+   "sub": "制造·工程实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "private",
+   "region": "fs",
+   "city": "佛山",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "机械",
+    "电气",
+    "自动化",
+    "工业设计"
+   ],
+   "window": "暑期，企业直招",
+   "windowEnd": 0,
+   "url": "https://careers.midea.com/",
+   "note": "佛山总部，实习体系成熟，机械与电气专业的典型去处。",
+   "tags": [
+    "制造",
+    "佛山",
+    "家电"
+   ],
+   "jobLink": true,
+   "level": "入门"
+  },
+  {
+   "id": "it-gree",
+   "company": "格力电器 · 工程技术实习",
+   "sub": "制造·工程实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "private",
+   "region": "zh",
+   "city": "珠海",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "机械设计",
+    "电气工程",
+    "制冷",
+    "自动化"
+   ],
+   "window": "暑期，企业直招",
+   "windowEnd": 0,
+   "url": "https://www.gree.com",
+   "note": "珠海本地，制冷与机械方向的实习机会稳定。",
+   "tags": [
+    "制造",
+    "珠海",
+    "家电"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-shein",
+   "company": "SHEIN · 运营/供应链实习",
+   "sub": "跨境电商·运营实习",
+   "channel": "intern",
+   "majorGroup": "trade",
+   "nature": "private",
+   "region": "gz",
+   "city": "广州/深圳",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "国际贸易",
+    "商务英语",
+    "电子商务",
+    "供应链管理"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.shein.com",
+   "note": "总部广州，跨境快时尚。运营、选品、供应链岗位多，门槛相对低。",
+   "tags": [
+    "跨境电商",
+    "广州",
+    "运营"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-pdd-temu",
+   "company": "拼多多 Temu · 跨境运营实习",
+   "sub": "跨境电商·运营实习",
+   "channel": "intern",
+   "majorGroup": "trade",
+   "nature": "private",
+   "region": "cn",
+   "city": "广州/上海",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "国际贸易",
+    "电子商务",
+    "市场营销",
+    "外语"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://careers.pinduoduo.com",
+   "note": "Temu 跨境业务扩张快，招商与运营岗实习机会多。",
+   "tags": [
+    "跨境电商",
+    "运营"
+   ],
+   "jobLink": true,
+   "level": "入门"
+  },
+  {
+   "id": "it-kwm",
+   "company": "金杜律师事务所 · 实习",
+   "sub": "律所·法律实习",
+   "channel": "intern",
+   "majorGroup": "gov",
+   "nature": "private",
+   "region": "sz",
+   "city": "深圳/广州/北京",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "法学",
+    "知识产权",
+    "国际经济法"
+   ],
+   "window": "全年滚动，寒暑假集中",
+   "windowEnd": 0,
+   "url": "https://www.kwm.com",
+   "note": "红圈所之一，深圳分所规模大。实习是进红圈所的主要路径，对法考与英语有要求。",
+   "tags": [
+    "律所",
+    "红圈",
+    "法学"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-zhonglun",
+   "company": "中伦律师事务所 · 实习",
+   "sub": "律所·法律实习",
+   "channel": "intern",
+   "majorGroup": "gov",
+   "nature": "private",
+   "region": "sz",
+   "city": "深圳/广州/北京",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "法学",
+    "国际经济法"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.zhonglun.com",
+   "note": "红圈所，资本市场与房地产团队强，深圳所有实习生名额。",
+   "tags": [
+    "律所",
+    "红圈",
+    "法学"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-junhe",
+   "company": "君合律师事务所 · 实习",
+   "sub": "律所·法律实习",
+   "channel": "intern",
+   "majorGroup": "gov",
+   "nature": "private",
+   "region": "gz",
+   "city": "广州/北京/上海",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "法学",
+    "国际经济法"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.junhe.com",
+   "note": "老牌红圈所，广州有分所。涉外业务多，英语能力是硬门槛。",
+   "tags": [
+    "律所",
+    "红圈",
+    "涉外"
+   ],
+   "jobLink": false,
+   "level": "核心"
+  },
+  {
+   "id": "it-haitian",
+   "company": "海天味业 · 生产/品控实习",
+   "sub": "食品·生产实习",
+   "channel": "intern",
+   "majorGroup": "marine",
+   "nature": "private",
+   "region": "fs",
+   "city": "佛山",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "食品科学与工程",
+    "食品质量与安全",
+    "生物工程"
+   ],
+   "window": "暑期，企业直招或学院组织",
+   "windowEnd": 0,
+   "url": "https://www.haitian-food.com",
+   "note": "佛山本地调味品龙头，食品学院的生产实习常安排在此，发酵与品控岗位对口。",
+   "tags": [
+    "食品",
+    "佛山",
+    "生产"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-yili",
+   "company": "伊利集团 · 生产/质量实习",
+   "sub": "食品·生产实习",
+   "channel": "intern",
+   "majorGroup": "marine",
+   "nature": "private",
+   "region": "cn",
+   "city": "内蒙古/广东工厂",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "食品科学与工程",
+    "食品质量与安全",
+    "机械"
+   ],
+   "window": "暑期，企业直招",
+   "windowEnd": 0,
+   "url": "https://www.yili.com",
+   "note": "食品专业校招大户，暑期有工厂生产实习项目，华南有工厂。",
+   "tags": [
+    "食品",
+    "乳业",
+    "生产"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-anjoy",
+   "company": "安井食品 · 品控/生产实习",
+   "sub": "食品·生产实习",
+   "channel": "intern",
+   "majorGroup": "marine",
+   "nature": "private",
+   "region": "cn",
+   "city": "福建/广东基地",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "食品科学与工程",
+    "食品质量与安全"
+   ],
+   "window": "暑期，企业直招",
+   "windowEnd": 0,
+   "url": "https://www.anjoyfoods.com",
+   "note": "速冻食品龙头，广东有生产基地，品控岗位需求稳定。",
+   "tags": [
+    "食品",
+    "速冻",
+    "品控"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-gsi-yard",
+   "company": "广船国际 · 船厂实习",
+   "sub": "船舶·船厂实习",
+   "channel": "intern",
+   "majorGroup": "tech",
+   "nature": "soe",
+   "region": "gz",
+   "city": "广州南沙",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "船舶与海洋工程",
+    "轮机工程",
+    "焊接技术"
+   ],
+   "window": "暑期，通过学院或企业直招",
+   "windowEnd": 0,
+   "url": "http://www.chinagsi.com",
+   "note": "华南最大造船企业之一。船厂实习是船舶专业的硬通货，能直接进车间看建造流程。",
+   "tags": [
+    "船舶",
+    "广州",
+    "央企"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-hpws-yard",
+   "company": "黄埔文冲 · 船厂实习",
+   "sub": "船舶·船厂实习",
+   "channel": "intern",
+   "majorGroup": "tech",
+   "nature": "soe",
+   "region": "gz",
+   "city": "广州黄埔",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "船舶与海洋工程",
+    "轮机工程",
+    "机械"
+   ],
+   "window": "暑期，通过学院或企业直招",
+   "windowEnd": 0,
+   "url": "http://www.csschpws.net.cn",
+   "note": "中船集团华南另一主力船厂，军品任务多，实习政审较严。",
+   "tags": [
+    "船舶",
+    "广州",
+    "军工"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-guolian",
+   "company": "国联水产 · 养殖/加工实习",
+   "sub": "水产·企业实习",
+   "channel": "intern",
+   "majorGroup": "marine",
+   "nature": "private",
+   "region": "zj",
+   "city": "湛江",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "水产养殖",
+    "食品科学与工程",
+    "食品质量与安全"
+   ],
+   "window": "寒暑假，企业直招或学院组织",
+   "windowEnd": 0,
+   "url": "https://www.guolian.cn",
+   "note": "湛江本地上市公司，对虾全产业链。通勤方便，是水产与食品专业最容易拿到的实习。",
+   "tags": [
+    "水产",
+    "湛江本地",
+    "对虾"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-hengxing",
+   "company": "恒兴集团 · 养殖基地实习",
+   "sub": "水产·企业实习",
+   "channel": "intern",
+   "majorGroup": "marine",
+   "nature": "private",
+   "region": "zj",
+   "city": "湛江",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "水产养殖",
+    "动物科学",
+    "食品科学"
+   ],
+   "window": "寒暑假，企业直招或学院组织",
+   "windowEnd": 0,
+   "url": "https://www.gdhx888.com",
+   "note": "湛江本土水产龙头，养殖基地招实习生。条件相对艰苦，但能学到一线养殖技术。",
+   "tags": [
+    "水产",
+    "湛江本地",
+    "养殖"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-zjport",
+   "company": "湛江港集团 · 港口运营实习",
+   "sub": "国企·实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "soe",
+   "region": "zj",
+   "city": "湛江",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "港口航道",
+    "物流管理",
+    "机械",
+    "航海技术"
+   ],
+   "window": "暑期，通过学院或企业公告",
+   "windowEnd": 0,
+   "url": "https://www.zjport.com",
+   "note": "本地港口运营主体，暑期有实习名额。港机与物流方向对口，通勤零成本。",
+   "tags": [
+    "国企",
+    "湛江本地",
+    "港口"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-baosteel",
+   "company": "宝钢湛江钢铁 · 工程技术实习",
+   "sub": "国企·实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "soe",
+   "region": "zj",
+   "city": "湛江东海岛",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "冶金工程",
+    "材料成型",
+    "机械",
+    "自动化"
+   ],
+   "window": "暑期，通过学院或企业公告",
+   "windowEnd": 0,
+   "url": "https://www.baosteel.com",
+   "note": "宝武体系内，湛江东海岛。工科专业暑期的本地首选之一。",
+   "tags": [
+    "国企",
+    "湛江本地",
+    "钢铁"
+   ],
+   "jobLink": false,
+   "level": "进阶"
+  },
+  {
+   "id": "it-survey",
+   "company": "海洋科考 / 渔业资源调查",
+   "sub": "科研·科考实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "zj",
+   "city": "湛江/南海",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "majors": [
+    "海洋渔业科学与技术",
+    "海洋科学",
+    "水产养殖"
+   ],
+   "window": "跟随课题组，常年有航次",
+   "windowEnd": 0,
+   "url": "https://zp.gdou.edu.cn/",
+   "note": "广海独有的机会：跟本院老师出海科考、参与渔业资源调查。对保研和进科研院所帮助极大，找导师比找企业重要。",
+   "tags": [
+    "科研",
+    "广海特色",
+    "科考"
+   ],
+   "jobLink": true,
+   "level": "进阶"
+  },
+  {
+   "id": "it-gov",
+   "company": "政务实习 / 机关实习",
+   "sub": "公共部门·实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "public",
+   "region": "zj",
+   "city": "湛江/广东",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "不限专业",
+    "法学",
+    "行政管理",
+    "汉语言文学"
+   ],
+   "window": "寒暑假，通过团委或学院推荐",
+   "windowEnd": 0,
+   "url": "https://www.gd.gov.cn",
+   "note": "含金量在「体制内经历」，对考公考编有帮助。走学校团委、学院或「返家乡」社会实践渠道，不收费。",
+   "tags": [
+    "政府",
+    "机关",
+    "简历加分"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  },
+  {
+   "id": "it-ambassador",
+   "company": "校园大使（企业校园推广）",
+   "sub": "通用·校园实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "private",
+   "region": "cn",
+   "city": "校内",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "不限专业",
+    "市场营销"
+   ],
+   "window": "全年滚动，企业直招",
+   "windowEnd": 0,
+   "url": "https://zhaopin.iguopin.com/",
+   "note": "互联网、快消、车企常年招校园大使，做校园推广与宣讲会组织。门槛低、时间灵活，适合大一大二。",
+   "tags": [
+    "校园大使",
+    "低门槛"
+   ],
+   "jobLink": true,
+   "level": "入门"
+  },
+  {
+   "id": "it-remote",
+   "company": "远程实习（内容 / 运营 / 数据）",
+   "sub": "通用·远程实习",
+   "channel": "intern",
+   "majorGroup": "general",
+   "nature": "private",
+   "region": "cn",
+   "city": "远程",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "不限专业"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://zhaopin.iguopin.com/",
+   "note": "适合大一大二起步。注意：正规实习不会向学生收费，遇到「内推费」「保过费」直接拒绝。",
+   "tags": [
+    "远程",
+    "低门槛",
+    "防骗"
+   ],
+   "jobLink": true,
+   "level": "入门"
+  },
+  {
+   "id": "it-ngo",
+   "company": "公益组织 / 社工机构实习",
+   "sub": "公益·实习",
+   "channel": "intern",
+   "majorGroup": "gov",
+   "nature": "public",
+   "region": "gd",
+   "city": "湛江/广东",
+   "grades": [
+    "2027",
+    "2028",
+    "2029"
+   ],
+   "majors": [
+    "社会工作",
+    "社会学",
+    "不限专业"
+   ],
+   "window": "全年滚动",
+   "windowEnd": 0,
+   "url": "https://www.gd.gov.cn",
+   "note": "对想考社工编、进公益行业或申请海外研究生的学生有帮助，通常无薪或低薪。",
+   "tags": [
+    "公益",
+    "社工",
+    "软实力"
+   ],
+   "jobLink": false,
+   "level": "入门"
+  }
+ ]
+}

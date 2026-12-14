@@ -1,0 +1,64 @@
+{
+ "cat": "events",
+ "label": "本校招聘会",
+ "desc": "广东海洋大学宣讲会与招聘会日程。数据来源：广东海洋大学就业信息网（gdou.jysd.com）。",
+ "source": "https://gdou.jysd.com",
+ "updated": "2026-12-09",
+ "items": [
+  {
+   "id": "ev-20261209-8970",
+   "title": "广东十而立新材料有限公司 宣讲会",
+   "date": "2026-12-09",
+   "time": "09:00-11:30",
+   "place": "钟海楼 02017",
+   "campus": "湖光校区",
+   "kind": "宣讲会",
+   "target": "2027届 · 应用化学",
+   "industry": "新材料",
+   "channel": "job",
+   "majorGroup": "tech",
+   "nature": "private",
+   "grades": [
+    "2027"
+   ],
+   "url": "https://gdou.jysd.com/teachin/view/id/215099"
+  },
+  {
+   "id": "ev-20261214-5933",
+   "title": "广东顺德海氏烘焙电器有限公司 宣讲会",
+   "date": "2026-12-14",
+   "time": "10:00-12:00",
+   "place": "钟海楼 03028",
+   "campus": "湖光校区",
+   "kind": "宣讲会",
+   "target": "2027届 · 机械/电气/食品",
+   "industry": "家电制造",
+   "channel": "job",
+   "majorGroup": "tech",
+   "nature": "private",
+   "grades": [
+    "2027"
+   ],
+   "url": "https://gdou.jysd.com/teachin/view/id/215075"
+  },
+  {
+   "id": "ev-20261220-6419",
+   "title": "2027届毕业生校园招聘会（阳江校区专场）",
+   "date": "2026-12-20",
+   "time": "09:00-15:00",
+   "place": "阳江校区 综合楼",
+   "campus": "阳江校区",
+   "kind": "招聘会",
+   "target": "2027届 全体",
+   "industry": "综合",
+   "channel": "job",
+   "majorGroup": "general",
+   "nature": "private",
+   "grades": [
+    "2027"
+   ],
+   "url": "https://gdou.jysd.com/largefairs/view/domain/gdou/a/y/id/10047/type/1/page/"
+  }
+ ],
+ "notice": "由 data/events.csv 自动生成，请勿直接编辑本文件。"
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>我的专业对口清单 · 海大就业导航</title>
+<meta name="description" content="输入专业，看这个方向在广海能投哪些企业、有几家在湛江。可以保存成图片，直接发到班级群。">
+<meta name="theme-color" content="#1c3d6e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='6' fill='%231c3d6e'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>海</text></svg>">
+<link rel="stylesheet" href="css/style.css?v=29">
+</head>
+<body data-page="share">
+
+<div class="site-top">
+  <div class="in">
+    <div class="site-id">
+      <span class="emblem">海</span>
+      <div class="txt">
+        <b>海大就业导航</b>
+        <span>面向广东海洋大学学生 · 非校方主办</span>
+      </div>
+    </div>
+    <button class="menu-btn" aria-label="菜单">菜单</button>
+    <div class="site-tools">
+      <a class="lnk" href="index.html">网站首页</a>
+      <a class="lnk" href="browse.html?channel=job">信息查询</a>
+    </div>
+  </div>
+</div>
+
+<nav class="mainnav" id="mainnav">
+  <div class="in">
+    <a href="index.html">网站首页</a>
+    <a href="browse.html?channel=job" data-channel="job">就业信息</a>
+    <a href="browse.html?channel=intern" data-channel="intern">实习信息</a>
+    <a href="browse.html?channel=exam" data-channel="exam">招考信息</a>
+    <a href="calendar.html">宣讲日历</a>
+    <a href="report.html">数据观察</a>
+    <a href="coop.html">校园合作</a>
+    <a href="about.html">关于本站</a>
+  </div>
+</nav>
+
+<main class="sp">
+
+  <header class="sp-hd">
+    <div class="k">对口清单 · 一键生成</div>
+    <h1>我学的这个专业，<br>在广海到底能投哪些公司</h1>
+    <p class="lead">输入你的专业，立刻知道三件事：这个方向有多少家企业在招、有几家在湛江、具体是哪几家。生成一张图，直接发班级群。</p>
+  </header>
+
+  <section class="sp-box" id="sp-box">
+    <div class="sp-search">
+      <input id="sp-q" type="search" placeholder="输入专业名，如 水产养殖学 / 会计学 / 汉语言文学" autocomplete="off" aria-label="输入专业名">
+      <button class="btn-p" id="sp-go" type="button">看我的对口企业</button>
+      <div class="mf-drop" id="sp-drop" hidden></div>
+    </div>
+    <p class="sp-hint">支持 253 个本科专业；也可以输入专业大类，如「计算机」「水产」「会计」。</p>
+  </section>
+
+  <p class="sp-err" id="sp-empty" hidden></p>
+
+  <section class="sp-result" id="sp-result" hidden>
+    <div class="sp-card">
+      <div class="sp-top">
+        <div class="sp-word" id="sp-word"></div>
+        <div class="sp-group" id="sp-group"></div>
+      </div>
+
+      <div class="sp-figs" id="sp-figs"></div>
+
+      <div class="sp-sub">对口企业（点名字直达官方入口）</div>
+      <ul class="sp-list" id="sp-list"></ul>
+      <p class="sp-note" id="sp-note"></p>
+    </div>
+
+    <div class="sp-actions" id="sp-actions" hidden>
+      <button class="btn-p" id="sp-save" type="button">保存成图片</button>
+      <button class="btn-o" id="sp-share" type="button" hidden>分享给同学</button>
+      <button class="btn-o" id="sp-copy" type="button">复制链接</button>
+      <span class="sp-tip" id="sp-tip"></span>
+    </div>
+
+    <div class="sp-copybox">
+      <label for="sp-link">专属链接（发给同学，他打开就是同一个专业）</label>
+      <input id="sp-link" type="text" readonly>
+    </div>
+
+    <div class="sp-lead">
+      <div>
+        <h3>把这个清单发给同学</h3>
+        <p>群里总有人问「我这个专业能投啥」。你发一张图，比说十句有用。他点开链接，还能生成自己的。</p>
+      </div>
+      <div class="sp-qr">
+        <img src="assets/qr-wechat.png" alt="个人微信二维码">
+        <span>有问题直接问我</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-why">
+    <h2>这张清单是怎么算出来的</h2>
+    <ul>
+      <li><b>板块企业数</b>：这个专业所属大类对应的板块里，站内收录的全部企业数。</li>
+      <li><b>明确对口</b>：企业「对口专业」字段里写了这个方向的企业数。企业没写的，不代表不招，只是没写。</li>
+      <li><b>湛江本地</b>：按企业所在城市统计。总部在外地、在湛江有基地的，可能没算进来。</li>
+      <li><b>数据来源</b>：学校就业网、企业官网与官方招聘平台，每天更新。<strong>不做推荐排序</strong>，列表按库内顺序，不是排名。</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="links">
+      <a href="browse.html?channel=job">就业信息</a>
+      <a href="browse.html?channel=intern">实习信息</a>
+      <a href="browse.html?channel=exam">招考信息</a>
+      <a href="calendar.html">宣讲日历</a>
+      <a href="report.html">数据观察</a>
+      <a href="coop.html">校园合作</a>
+      <a href="about.html">关于本站</a>
+      <a href="about.html#me">联系我</a>
+    </div>
+    <div class="meta">
+      <strong>本站性质：</strong>由广东海洋大学学生个人维护、海大乡创学生团队协作运营的信息聚合站，<strong>非校方主办，未获校方授权或背书</strong>。<br>
+      <strong>说明：</strong>本页数量为站内收录统计，不代表整个就业市场；企业对口专业由企业自行填写，本站不做判定，也不做推荐排序。<br>
+      <strong>收费说明：</strong>学生使用本站永久免费，不代收简历、不参与录用环节。<br>
+      <strong>免责声明：</strong>若权利人认为内容侵权，请邮件至 <a href="mailto:a3164587947@163.com">a3164587947@163.com</a>，我们将在 3 个工作日内核实处理。
+    </div>
+    <div class="copy">本站为学生自建信息站点 · 未办理 ICP 备案 · 联系 <a href="mailto:a3164587947@163.com">a3164587947@163.com</a></div>
+  </div>
+</footer>
+
+<script src="js/app.js?v=29"></script>
+<script src="js/share.js?v=29"></script>
+<script src="js/track.js?v=1"></script>
+</body>
+</html>
