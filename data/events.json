@@ -1,47 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "jf59393",
-   "title": "文科学院联合专场——2027届毕业生供需见面会",
-   "date": "2026-10-21",
-   "time": "14:30-17:30",
-   "place": "湛江市麻章区海大路1号广东海洋大学——博文楼一楼",
-   "kind": "招聘会",
-   "mode": "现场招聘会",
-   "online": false,
-   "url": "https://gdou.jysd.com/jobfair/view/id/59393",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "jf59394",
-   "title": "农林牧渔食秋季联合专场——2027届毕业生供需见面会",
-   "date": "2026-10-21",
-   "time": "14:30-17:30",
-   "place": "湛江市麻章区海大路1号广东海洋大学——广学楼一楼",
-   "kind": "招聘会",
-   "mode": "现场招聘会",
-   "online": false,
-   "url": "https://gdou.jysd.com/jobfair/view/id/59394",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc212908",
    "title": "深圳诺普信作物科学股份有限公司",
