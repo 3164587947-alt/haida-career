@@ -1,45 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc212908",
-   "title": "深圳诺普信作物科学股份有限公司",
-   "date": "2026-10-22",
-   "time": "09:00-11:30",
-   "place": "钟海楼02017",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/212908",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213017",
-   "title": "新希望六和股份有限公司",
-   "date": "2026-10-22",
-   "time": "15:00-17:30",
-   "place": "广学楼231",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213017",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc213315",
    "title": "牧原食品集团股份有限公司",
@@ -1161,6 +1125,46 @@
    "target": ""
   },
   {
+   "id": "cp1159754",
+   "title": "广州建筑集团2027年应届毕业生校园招聘公告",
+   "date": "",
+   "pubDate": "2026-12-21",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1159754",
+   "src": "就业网",
+   "company": "广州建筑集团",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1159745",
+   "title": "茨岗科技2027年春季招聘公告",
+   "date": "",
+   "pubDate": "2026-12-21",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1159745",
+   "src": "就业网",
+   "company": "茨岗科技2027年春季招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
    "id": "cp1159299",
    "title": "安阳师范学院甲骨文信息处理教育部重点实验室2026年诚聘高层次人才",
    "date": "",
@@ -1912,46 +1916,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1148166",
    "src": "就业网",
    "company": "广东伟经集团",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1148136",
-   "title": "齐齐哈尔工程学院硕士招聘简章",
-   "date": "",
-   "pubDate": "2026-10-26",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1148136",
-   "src": "就业网",
-   "company": "齐齐哈尔工程学院硕士招聘",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1147881",
-   "title": "锦江酒店2027校园招聘简章",
-   "date": "",
-   "pubDate": "2026-10-23",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1147881",
-   "src": "就业网",
-   "company": "锦江酒店2027校园招聘",
    "campus": "",
    "nature": "",
    "grades": [
