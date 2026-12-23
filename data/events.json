@@ -1,27 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc213315",
-   "title": "牧原食品集团股份有限公司",
-   "date": "2026-10-23",
-   "time": "15:00-17:30",
-   "place": "钟海楼03022",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213315",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc211492",
    "title": "碧桂园生活服务集团股份有限公司阳江分公司",
