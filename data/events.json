@@ -1,7 +1,7 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
   {
@@ -1107,6 +1107,26 @@
    "target": ""
   },
   {
+   "id": "cp1160226",
+   "title": "“精彩有你·共创未来”—精锻科技2027人才招聘",
+   "date": "",
+   "pubDate": "2026-12-23",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1160226",
+   "src": "就业网",
+   "company": "“精彩有你·共创未来”—精锻科技2027",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
    "id": "cp1159754",
    "title": "广州建筑集团2027年应届毕业生校园招聘公告",
    "date": "",
@@ -1878,26 +1898,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1148284",
    "src": "就业网",
    "company": "上海魔飞咨询管培生招聘最后两席",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1148166",
-   "title": "广东伟经集团2027届校园招聘",
-   "date": "",
-   "pubDate": "2026-10-26",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1148166",
-   "src": "就业网",
-   "company": "广东伟经集团",
    "campus": "",
    "nature": "",
    "grades": [
