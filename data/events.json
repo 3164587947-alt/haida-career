@@ -1,63 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc212747",
-   "title": "深圳市德尼环境技术有限公司",
-   "date": "2026-10-28",
-   "time": "15:00-17:30",
-   "place": "钟海楼03028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/212747",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc212433",
-   "title": "碧桂园生活服务集团股份有限公司阳江分公司",
-   "date": "2026-10-28",
-   "time": "15:00-17:30",
-   "place": "慎思楼A102(多)",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/212433",
-   "src": "就业网",
-   "campus": "阳江校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc212691",
-   "title": "日丰企业集团有限公司",
-   "date": "2026-10-28",
-   "time": "19:00-21:30",
-   "place": "钟海楼03028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/212691",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc213625",
    "title": "广东电网有限责任公司湛江供电局",
@@ -1791,46 +1737,6 @@
    "target": ""
   },
   {
-   "id": "cp1148349",
-   "title": "广州众诺微电子有限公司",
-   "date": "",
-   "pubDate": "2026-10-27",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1148349",
-   "src": "就业网",
-   "company": "广州众诺微电子有限公司",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1148305",
-   "title": "11.2安踏零售27届校园招聘-广东海洋大学站来啦！",
-   "date": "",
-   "pubDate": "2026-10-27",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1148305",
-   "src": "就业网",
-   "company": "11.2安踏零售27届校园招聘-广东海洋",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1148284",
    "title": "上海魔飞咨询管培生招聘最后两席",
    "date": "",
@@ -1862,6 +1768,46 @@
    "url": "https://gdou.jysd.com/campus/view/id/1148166",
    "src": "就业网",
    "company": "广东伟经集团",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1148136",
+   "title": "齐齐哈尔工程学院硕士招聘简章",
+   "date": "",
+   "pubDate": "2026-10-26",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1148136",
+   "src": "就业网",
+   "company": "齐齐哈尔工程学院硕士招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1147881",
+   "title": "锦江酒店2027校园招聘简章",
+   "date": "",
+   "pubDate": "2026-10-23",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1147881",
+   "src": "就业网",
+   "company": "锦江酒店2027校园招聘",
    "campus": "",
    "nature": "",
    "grades": [
