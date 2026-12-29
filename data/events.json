@@ -1,45 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc213625",
-   "title": "广东电网有限责任公司湛江供电局",
-   "date": "2026-10-29",
-   "time": "15:00-17:30",
-   "place": "钟海楼03029",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213625",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213458",
-   "title": "湛江辉亚科技有限公司",
-   "date": "2026-10-29",
-   "time": "19:00-21:30",
-   "place": "钟海楼03028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213458",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc213406",
    "title": "中企世华洋（天津）船舶管理有限公司",
