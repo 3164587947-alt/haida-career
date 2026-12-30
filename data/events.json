@@ -1,63 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc213406",
-   "title": "中企世华洋（天津）船舶管理有限公司",
-   "date": "2026-10-30",
-   "time": "14:00-15:00",
-   "place": "线上宣讲",
-   "kind": "线上宣讲",
-   "online": true,
-   "url": "https://gdou.jysd.com/teachin/view/id/213406",
-   "src": "就业网",
-   "campus": "线上",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc212773",
-   "title": "姚品国际2026年校园招聘空中宣讲会",
-   "date": "2026-10-30",
-   "time": "15:00-15:30",
-   "place": "线上宣讲",
-   "kind": "线上宣讲",
-   "online": true,
-   "url": "https://gdou.jysd.com/teachin/view/id/212773",
-   "src": "就业网",
-   "campus": "线上",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213591",
-   "title": "建瀚工程管理有限公司",
-   "date": "2026-10-30",
-   "time": "19:00-21:30",
-   "place": "海滨校区教学楼101",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213591",
-   "src": "就业网",
-   "campus": "海滨校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc213485",
    "title": "招商局港口（华南）营运中心校园招聘宣讲会",
