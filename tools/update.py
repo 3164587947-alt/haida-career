@@ -114,7 +114,8 @@ def bump_version(dry):
         p = os.path.join(DATA, name)
         try:
             with open(p, encoding="utf-8") as fh:
-                counts[key] = len(json.load(fh))
+                d = json.load(fh)
+            counts[key] = len(d["items"]) if isinstance(d, dict) and "items" in d else len(d)
         except Exception:
             counts[key] = None
 
