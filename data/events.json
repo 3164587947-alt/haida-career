@@ -1,99 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "tc213485",
-   "title": "招商局港口（华南）营运中心校园招聘宣讲会",
-   "date": "2026-10-31",
-   "time": "15:00-17:30",
-   "place": "海滨校区教学楼202",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213485",
-   "src": "就业网",
-   "campus": "海滨校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213423",
-   "title": "佛山市钒音科技有限公司",
-   "date": "2026-10-31",
-   "time": "15:00-17:30",
-   "place": "钟海楼04028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213423",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213667",
-   "title": "佛山市揽德包装机械有限公司",
-   "date": "2026-10-31",
-   "time": "19:00-21:30",
-   "place": "钟海楼03028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213667",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213539",
-   "title": "阳江喜之郎果冻制造有限公司",
-   "date": "2026-10-31",
-   "time": "19:00-21:30",
-   "place": "钟海楼03021",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213539",
-   "src": "就业网",
-   "campus": "阳江校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213486",
-   "title": "招商局港口（华南）营运中心校园招聘宣讲会",
-   "date": "2026-10-31",
-   "time": "19:00-21:30",
-   "place": "钟海楼03020",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213486",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "jf58242",
    "title": "广东省2027届普通高校毕业生供需对接活动 （粤西地区专场）",
@@ -1607,26 +1517,6 @@
    "target": ""
   },
   {
-   "id": "cp1150006",
-   "title": "腾讯系公司2027届秋招启动！",
-   "date": "",
-   "pubDate": "2026-10-30",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1150006",
-   "src": "就业网",
-   "company": "腾讯系公司2027届秋招启动！",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1149998",
    "title": "广东广电网络2027届秋季校园招聘简章",
    "date": "",
@@ -1718,6 +1608,26 @@
    "url": "https://gdou.jysd.com/campus/view/id/1147881",
    "src": "就业网",
    "company": "锦江酒店2027校园招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1147850",
+   "title": "衢州市万汇食品有限公司",
+   "date": "",
+   "pubDate": "2026-10-23",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1147850",
+   "src": "就业网",
+   "company": "衢州市万汇食品有限公司",
    "campus": "",
    "nature": "",
    "grades": [
