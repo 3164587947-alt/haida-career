@@ -1,0 +1,44 @@
+name: 🐛 问题反馈
+description: 页面打不开、样式错乱、筛选不对、数据加载失败等
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！如果是**数据写错 / 链接失效**，请改用「数据纠错」模板。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 哪个页面、点了什么、看到了什么
+      placeholder: 例：browse.html 按「湛江 + 国企」筛选，列表比不筛选时还多……
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: 你期望的结果
+    validations:
+      required: false
+  - type: input
+    id: page
+    attributes:
+      label: 页面地址
+      placeholder: browse.html?region=zj
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备
+      options:
+        - 手机（微信内置浏览器）
+        - 手机（系统浏览器）
+        - 电脑（Edge / Chrome）
+        - 其他
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或补充
+      description: 可直接拖图进来
+    validations:
+      required: false

@@ -1,0 +1,46 @@
+name: 📝 数据纠错
+description: 某条企业/岗位/宣讲会的信息写错了、过期了、链接挂了
+title: "[Data] "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **只按事实改。** 请尽量给出可核验的依据（官方链接 / 公告截图 / 就业网原页）。
+        不要在这里填任何个人隐私信息。
+  - type: input
+    id: company
+    attributes:
+      label: 涉及的公司 / 岗位 / 活动
+      placeholder: 例：广东海洋大学 2027 届宣讲会（jsb 页面 id）或「中广核湛江核电」
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 企业名称 / 性质错误
+        - 城市 / 地区错误
+        - 面向届别 / 专业错误
+        - 招聘窗口 / 截止时间不对
+        - 链接打不开或不是官方入口
+        - 记录已下线 / 已过季
+        - 应新增某家企业或岗位
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 实际情况 & 依据
+      placeholder: 现在写的是「…」，应为「…」；依据：官方招聘页链接 / 公告原文截图
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 依据链接（官方优先）
+      placeholder: https://
+    validations:
+      required: false

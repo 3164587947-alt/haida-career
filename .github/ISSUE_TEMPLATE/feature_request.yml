@@ -1,0 +1,33 @@
+name: 💡 功能建议
+description: 想加一个筛选、一个入口、一种提醒——先聊清楚场景
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 提醒：这个站点只做**信息导航**。不代投简历、不收学生费用、不给企业做排名。
+  - type: textarea
+    id: scene
+    attributes:
+      label: 你在什么场景下觉得需要它
+      placeholder: 例：大三下学期想找湛江本地的实习，现在只能一个个翻……
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望它长什么样
+    validations:
+      required: false
+  - type: dropdown
+    id: who
+    attributes:
+      label: 受益的人多吗
+      options:
+        - 大部分广海学生
+        - 某个专业 / 某个校区
+        - 个别同学
+        - 说不好
+    validations:
+      required: false
