@@ -12,7 +12,7 @@
 - `.github/workflows/update.yml`：每天北京时间 06:00 自动跑数据流水线并提交
 - `.github/workflows/deploy-pages.yml`：push 到 `main` 后自动部署 GitHub Pages
 - `.github/ISSUE_TEMPLATE/`（bug / 功能 / 数据纠错）与 `PULL_REQUEST_TEMPLATE.md`
-- `data/meta.json`：记录版本号（v31）、更新时间与各通道条数
+- `data/meta.json`：修正计数（`counts` 此前被错误地写成顶层键数量 4/4/4/5，现为 875 / 61 / 12 / 86），版本号 v47
 
 ### 变更
 
@@ -22,6 +22,7 @@
 ### 修复
 
 - 仓库此前未提交 `.github/`，README 里写的「Actions 已配置」与仓库实际不一致，本次补齐
+- 合并远程 main 的 19 个自动更新提交（含已在线运行的 `update.yml` 与最新数据），页面版本号对齐到 `?v=47`；用最新数据重拍全部截图
 
 ## [1.0.0] - 2026-12-10
 
