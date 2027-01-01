@@ -1,172 +1,9 @@
 {
  "channel": "event",
  "label": "宣讲与招聘活动",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "广东海洋大学就业网 gdou.jysd.com",
  "items": [
-  {
-   "id": "jf58242",
-   "title": "广东省2027届普通高校毕业生供需对接活动 （粤西地区专场）",
-   "date": "2026-11-01",
-   "time": "09:00-16:00",
-   "place": "湛江市麻章区海大路1号广东海洋大学东区体育场",
-   "kind": "招聘会",
-   "mode": "现场招聘会",
-   "online": false,
-   "url": "https://gdou.jysd.com/jobfair/view/id/58242",
-   "src": "就业网",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213574",
-   "title": "郑州名匠网络科技有限公司广州分公司",
-   "date": "2026-11-01",
-   "time": "14:00-17:30",
-   "place": "艺海楼A302",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213574",
-   "src": "就业网",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213721",
-   "title": "中海物业集团2027届管培生校园招聘广海站",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03020",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213721",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "soe",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213674",
-   "title": "思考乐教育集团（深圳）2027届秋招宣讲会",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼04021",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213674",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213673",
-   "title": "广州思考乐咨询服务有限公司",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03035",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213673",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213645",
-   "title": "天津滨海概念人力信息科技有限公司",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03027",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213645",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213602",
-   "title": "中康（百色）食品有限公司",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03026",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213602",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc213415",
-   "title": "广东三雄极光照明股份有限公司",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03028",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/213415",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "tc212872",
-   "title": "广州市朴朴网络科技有限公司",
-   "date": "2026-11-01",
-   "time": "15:00-17:30",
-   "place": "钟海楼03021",
-   "kind": "宣讲会",
-   "online": false,
-   "url": "https://gdou.jysd.com/teachin/view/id/212872",
-   "src": "就业网",
-   "campus": "湖光校区",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
   {
    "id": "tc213604",
    "title": "易事特集团股份有限公司",
@@ -997,26 +834,6 @@
    "target": ""
   },
   {
-   "id": "cp1157529",
-   "title": "齐鲁理工学院2026年诚聘海内外优秀人才",
-   "date": "",
-   "pubDate": "2026-12-07",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1157529",
-   "src": "就业网",
-   "company": "齐鲁理工学院2026年诚聘海内外优秀人才",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1157437",
    "title": "往届可投-科锐国际2027校园招聘（IT 专场）",
    "date": "",
@@ -1057,26 +874,6 @@
    "target": ""
   },
   {
-   "id": "cp1156677",
-   "title": "河北传媒学院2026年高层次人才招聘公告",
-   "date": "",
-   "pubDate": "2026-12-02",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1156677",
-   "src": "就业网",
-   "company": "河北传媒学院2026年高层次人才招聘",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1156494",
    "title": "多益网络2027届校园招聘冬季补录批次开启！",
    "date": "",
@@ -1088,26 +885,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1156494",
    "src": "就业网",
    "company": "多益网络2027届校园招聘冬季补录批次开",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1155832",
-   "title": "云南工商学院2026年高层次人才招聘公告",
-   "date": "",
-   "pubDate": "2026-11-27",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1155832",
-   "src": "就业网",
-   "company": "云南工商学院2026年高层次人才招聘",
    "campus": "",
    "nature": "",
    "grades": [
@@ -1277,26 +1054,6 @@
    "target": ""
   },
   {
-   "id": "cp1152765",
-   "title": "广东农信2027年度校园招聘公告",
-   "date": "",
-   "pubDate": "2026-11-18",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1152765",
-   "src": "就业网",
-   "company": "广东农信2027年度校园招聘",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1152221",
    "title": "江谷生物2027届校园招聘简章",
    "date": "",
@@ -1368,26 +1125,6 @@
    "url": "https://gdou.jysd.com/campus/view/id/1151542",
    "src": "就业网",
    "company": "河池市2026年招聘高层次急需紧缺人才（",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
-   "id": "cp1151352",
-   "title": "成都艺术职业大学2026年人才招聘公告",
-   "date": "",
-   "pubDate": "2026-11-10",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1151352",
-   "src": "就业网",
-   "company": "成都艺术职业大学",
    "campus": "",
    "nature": "",
    "grades": [
@@ -1477,26 +1214,6 @@
    "target": ""
   },
   {
-   "id": "cp1150651",
-   "title": "克拉玛依职业技术学院高层次、急需紧缺人才引进岗位需求",
-   "date": "",
-   "pubDate": "2026-11-05",
-   "time": "",
-   "place": "",
-   "kind": "招聘公告",
-   "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1150651",
-   "src": "就业网",
-   "company": "克拉玛依职业技术学院高层次、急需紧缺人才",
-   "campus": "",
-   "nature": "",
-   "grades": [
-    "2027",
-    "2028"
-   ],
-   "target": ""
-  },
-  {
    "id": "cp1150420",
    "title": "深圳市科力尔智能控制技术有限公司招聘",
    "date": "",
@@ -1577,17 +1294,17 @@
    "target": ""
   },
   {
-   "id": "cp1148136",
-   "title": "齐齐哈尔工程学院硕士招聘简章",
+   "id": "cp1147136",
+   "title": "德尔玛集团2027届校园招聘",
    "date": "",
-   "pubDate": "2026-10-26",
+   "pubDate": "2026-10-20",
    "time": "",
    "place": "",
    "kind": "招聘公告",
    "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1148136",
+   "url": "https://gdou.jysd.com/campus/view/id/1147136",
    "src": "就业网",
-   "company": "齐齐哈尔工程学院硕士招聘",
+   "company": "德尔玛集团2027届校园招聘",
    "campus": "",
    "nature": "",
    "grades": [
@@ -1597,17 +1314,17 @@
    "target": ""
   },
   {
-   "id": "cp1147881",
-   "title": "锦江酒店2027校园招聘简章",
+   "id": "cp1146399",
+   "title": "上海魔飞企业管理咨询有限公司27届秋招管培生（上海/嘉兴/南宁）",
    "date": "",
-   "pubDate": "2026-10-23",
+   "pubDate": "2026-10-15",
    "time": "",
    "place": "",
    "kind": "招聘公告",
    "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1147881",
+   "url": "https://gdou.jysd.com/campus/view/id/1146399",
    "src": "就业网",
-   "company": "锦江酒店2027校园招聘",
+   "company": "上海魔飞企业管理咨询有限公司",
    "campus": "",
    "nature": "",
    "grades": [
@@ -1617,17 +1334,137 @@
    "target": ""
   },
   {
-   "id": "cp1147850",
-   "title": "衢州市万汇食品有限公司",
+   "id": "cp1146388",
+   "title": "五羊本田2027校园招聘简章",
    "date": "",
-   "pubDate": "2026-10-23",
+   "pubDate": "2026-10-15",
    "time": "",
    "place": "",
    "kind": "招聘公告",
    "online": false,
-   "url": "https://gdou.jysd.com/campus/view/id/1147850",
+   "url": "https://gdou.jysd.com/campus/view/id/1146388",
    "src": "就业网",
-   "company": "衢州市万汇食品有限公司",
+   "company": "五羊本田2027校园招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1145738",
+   "title": "南方海洋科学与工程广东省实验室（湛江）2027年科研人员校园招聘公告",
+   "date": "",
+   "pubDate": "2026-10-13",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1145738",
+   "src": "就业网",
+   "company": "南方海洋科学与工程广东省实验室（湛江）2",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1145432",
+   "title": "北京汇智云科人工智能科技有限责任公司",
+   "date": "",
+   "pubDate": "2026-10-11",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1145432",
+   "src": "就业网",
+   "company": "北京汇智云科人工智能科技有限责任公司",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1143360",
+   "title": "深圳市青岛啤酒华南营销有限公司",
+   "date": "",
+   "pubDate": "2026-10-10",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1143360",
+   "src": "就业网",
+   "company": "深圳市青岛啤酒华南营销有限公司",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1143118",
+   "title": "安琪集团2027年校园招聘简章",
+   "date": "",
+   "pubDate": "2026-10-09",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1143118",
+   "src": "就业网",
+   "company": "安琪集团2027年校园招聘",
+   "campus": "",
+   "nature": "",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1142988",
+   "title": "中铁建南沙投资发展有限公司2027年营销“焕新力”校园招聘",
+   "date": "",
+   "pubDate": "2026-10-09",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1142988",
+   "src": "就业网",
+   "company": "中铁建南沙投资发展有限公司",
+   "campus": "",
+   "nature": "soe",
+   "grades": [
+    "2027",
+    "2028"
+   ],
+   "target": ""
+  },
+  {
+   "id": "cp1142687",
+   "title": "万向三农集团2027届校园招聘正式启动",
+   "date": "",
+   "pubDate": "2026-10-08",
+   "time": "",
+   "place": "",
+   "kind": "招聘公告",
+   "online": false,
+   "url": "https://gdou.jysd.com/campus/view/id/1142687",
+   "src": "就业网",
+   "company": "万向三农集团",
    "campus": "",
    "nature": "",
    "grades": [
