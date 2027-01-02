@@ -1,10 +1,10 @@
 {
- "version": 48,
- "updated": "2027-01-01T02:32:12",
+ "version": 49,
+ "updated": "2027-01-02T02:34:05",
  "counts": {
   "jobs": 875,
   "interns": 61,
   "exams": 12,
-  "events": 77
+  "events": 0
  }
 }
